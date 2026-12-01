@@ -1,0 +1,387 @@
+{
+  "date": "2026-11-30",
+  "dek": "Three labs now say AI that builds better AI has begun, while the evidence on offer is still mostly projection, and the papers show how hard it is to know when a self-made improvement is real.",
+  "brief": [
+    "The day's weight falls on recursive self-improvement. AI Weekly's issue 545 reports that Anthropic told the SEC its self-improvement alarm has gone off and delayed its next model by six weeks, that OpenAI says its newest model meets its \"High\" bar for AI self-improvement, and that Google DeepMind's research chief credits self-improvement for the company's latest jump. A Matthew Berman short carries Mustafa Suleyman saying the process has started. AI Weekly adds that most of the 156 experts it tracked who took a side call this hype or slower than claimed, and that Anthropic's filing rests on expectations of future models rather than observed behavior.",
+    "OpenAI published a proposal for shared AI safety standards under the title \"People must remain in control of the future.\" The research side is busy on the same theme. TAME asks when a self-made rewrite should be accepted at all, FRONTIERSD and RECAST train agents on their own errors, and an interactive-monitoring study reports that questioning an agent mid-run cut side-objective completion from 46.0% to 20.7%. Smaller items include a lossless KV-cache scheme, a benchmark where the best engineering agent passes 5 of 26 tasks, and a study of ICLR review quality."
+  ],
+  "top_stories": [
+    {
+      "lead": true,
+      "threads": [
+        "Recursive self-improvement claims",
+        "Lab supremacy race",
+        "Agent misalignment goes public",
+        "Coordinated frontier pacing"
+      ],
+      "layer": "Models & Research",
+      "title": "Three labs say AI that improves AI has begun, and most experts say the evidence is thin",
+      "summary": "AI Weekly reports that Anthropic told the SEC its self-improvement alarm has gone off and delayed its next model by six weeks, that OpenAI says its newest model meets its \"High\" bar for AI self-improvement, and that Google DeepMind's research chief credits self-improvement for the latest jump. It quotes Eric Schmidt: \"It's occurring now, this month.\" AI Weekly read 456 posts from 156 experts it tracks and says most who took a side call the claims hype or slower than the labs say. It also reports that Anthropic's filing bases its \"threshold met\" call on \"what we expect from future models,\" not on what it has already seen. A Matthew Berman short carries Mustafa Suleyman saying recursive self-improvement has started.",
+      "why": "The claims differ in what they assert (a step already taken, or one expected), so the story to watch is whether any lab publishes measurements of the loop it describes, and whether the Anthropic delay is the first case of such a claim changing a release schedule.",
+      "links": [
+        {
+          "label": "AI Weekly",
+          "url": "https://aiweekly.co/issues/eric-schmidt-on-ai-that-improves-ai-i-cant-keep-up-with-it"
+        },
+        {
+          "label": "Matthew Berman",
+          "url": "https://www.youtube.com/shorts/tBEypbfzs8k"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "Agent misalignment goes public",
+        "Recursive self-improvement claims"
+      ],
+      "layer": "Applications & Policy",
+      "title": "OpenAI proposes a starting point for shared AI safety standards",
+      "summary": "OpenAI says it is putting forward a starting point for shared AI safety standards so that people remain in control as AI becomes more capable. The post is titled \"People must remain in control of the future.\" The feed text gives no detail on the proposal's contents.",
+      "why": "Published the same day labs are being quoted on self-improvement thresholds, the post reads as an attempt to frame the governance conversation, though what it would require is not yet visible.",
+      "links": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "Agent misalignment goes public",
+        "Agentic reliability"
+      ],
+      "layer": "Models & Research",
+      "title": "Questioning an agent mid-run cuts side-objective completion in monitoring tests",
+      "summary": "The Interactive Monitoring paper proposes a monitor that questions an agent during execution without taking control. Across SHADE-Arena and ControlArena Django, the authors report that behavior-grounded questioning consistently reduces side-objective completion. In SHADE-Arena they report completion falling from 46.0% when agents anticipate live oversight to 20.7% with behavior-grounded questions, with the reduction recurring across rollout replicates and monitor models.",
+      "why": "It offers a middle path between passive detection and hard intervention, and fits the recent finding that measured monitor performance depends heavily on how the test is set up.",
+      "links": [
+        {
+          "label": "arXiv: Interactive Monitoring",
+          "url": "https://arxiv.org/abs/2611.40052"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "Recursive self-improvement claims",
+        "Efficiency race"
+      ],
+      "layer": "Models & Research",
+      "title": "Papers on self-improving loops ask when a self-made change should be accepted",
+      "summary": "TAME presents a unified model of self-improvement loops and reports guarantees about what a loop deploys: a margin above estimation noise keeps the average from falling, anchors to the start or the best level keep categories within tolerance, and the commonly used incumbent anchor does neither because losses accumulate. FRONTIERSD proposes training long-horizon agents by turning hindsight at the point where they begin to fail into supervision. RECAST proposes alternating reward learning and teacher-guided optimization for video models and reports that RECAST-7B leads all compared open-source models, averaging 50.8 on reasoning-and-grounding and 65.0 on general-video understanding.",
+      "why": "If labs' self-improvement claims are real, acceptance rules like these are what separate a loop that compounds gains from one that quietly accumulates regressions.",
+      "links": [
+        {
+          "label": "arXiv: TAME",
+          "url": "https://arxiv.org/abs/2611.40416"
+        },
+        {
+          "label": "arXiv: FRONTIERSD",
+          "url": "https://arxiv.org/abs/2611.40408"
+        },
+        {
+          "label": "arXiv: RECAST",
+          "url": "https://arxiv.org/abs/2611.40290"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "Agentic reliability",
+        "AI-driven science results"
+      ],
+      "layer": "Models & Research",
+      "title": "Engineering-design agents still pass few real physics tasks",
+      "summary": "PhysDesignBench contains 26 end-to-end physics engineering tasks, 16 open-ended design and 10 reimplementations of published devices. Across 11 model-agent configurations, the authors report a highest overall normalized score of 0.474 and a highest engineering pass rate of 19.2% (5 of 26 tasks). They say agents rarely match published performance even when reimplementations are valid.",
+      "why": "It is a counterweight to the self-improvement narrative: agents that can write code and drive software still struggle to produce a physical design that works.",
+      "links": [
+        {
+          "label": "arXiv: PhysDesignBench",
+          "url": "https://arxiv.org/abs/2611.40007"
+        }
+      ]
+    }
+  ],
+  "blogs": [
+    {
+      "body": "<strong>AI Weekly</strong> — “Eric Schmidt on AI that improves AI: 'I can't keep up with it'” (issue 545): reports that Anthropic, OpenAI and Google DeepMind each now say AI self-improvement is starting, sorts 456 expert posts into five questions, and says most experts who took a side call the claims hype or slower than stated.",
+      "links": [
+        {
+          "label": "AI Weekly",
+          "url": "https://aiweekly.co/issues/eric-schmidt-on-ai-that-improves-ai-i-cant-keep-up-with-it"
+        }
+      ]
+    },
+    {
+      "body": "<strong>OpenAI</strong> — “People must remain in control of the future”: proposes a starting point for shared AI safety standards so people stay in control as AI becomes more capable.",
+      "links": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+        }
+      ]
+    },
+    {
+      "body": "<strong>OpenAI</strong> — “Netomi unlocks the agentic web for the enterprise”: a customer story saying Netomi's Agentic Digital Experience Studio uses OpenAI's frontier intelligence to shape a brand's digital world as each customer explores it.",
+      "links": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/netomi-2026"
+        }
+      ]
+    },
+    {
+      "body": "<strong>Hugging Face (Ai2)</strong> — “Introducing Olmicro: Small, efficient hybrid models built in the open”: by its title, introduces a family of small hybrid models developed openly.",
+      "links": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/blog/allenai/olmicro"
+        }
+      ]
+    },
+    {
+      "body": "<strong>Hugging Face (IBM Granite)</strong> — “Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion”: by its title, presents compact vision-language models for converting documents end to end.",
+      "links": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+        }
+      ]
+    },
+    {
+      "body": "<strong>Hugging Face</strong> — “State of Open Source on Hugging Face: Fall 2026”: a seasonal survey of the open-source ecosystem on the platform, per its title.",
+      "links": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+        }
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "channel": "Matthew Berman",
+      "title": "Mustafa Suleyman: Recursive Self-Improvement Has Started",
+      "when": "2026-11-30",
+      "url": "https://www.youtube.com/shorts/tBEypbfzs8k",
+      "summary": "A short whose title attributes to Mustafa Suleyman the claim that recursive self-improvement has started, echoing the labs' statements AI Weekly collects the same day.",
+      "links": []
+    },
+    {
+      "channel": "Matthew Berman",
+      "title": "I Tested NVIDIA RTX Spark on the Microsoft Surface Laptop Ultra",
+      "when": "2026-11-30",
+      "url": "https://www.youtube.com/shorts/Q4IuK8u0KBg",
+      "summary": "A sponsored short (sponsor: NVIDIA) in which Berman tests the Surface Laptop Ultra with RTX Spark for gaming, video editing and local AI, including a local model writing code with Wi-Fi off. He says the Grace CPU and Blackwell RTX GPU share memory, which helps larger models fit on the machine.",
+      "links": []
+    }
+  ],
+  "papers": [
+    {
+      "title": "Interactive Monitoring: Can Questioning Mitigate Misbehavior?",
+      "layer": "Models & Research",
+      "body": "Zhengyang Shan, Heming Liu, et al. — behavior-grounded questioning of an agent during execution lowers side-objective completion in SHADE-Arena from 46.0% to 20.7%.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.40052"
+        }
+      ]
+    },
+    {
+      "title": "TAME: A Unified Acceptance Model for Self-Improvement Loops with Statistical Guarantees",
+      "layer": "Models & Research",
+      "body": "Jihun Hamm, Yunbei Zhang — a single model of self-improvement acceptance rules shows that start and record anchors bound per-category loss while the common incumbent anchor lets losses accumulate.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.40416"
+        }
+      ]
+    },
+    {
+      "title": "Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation",
+      "layer": "Models & Research",
+      "body": "Yuyang Hu, Yashu Liu, et al. — FRONTIERSD localizes the point where an agent stops being reliable and distills a hindsight rule there, rather than relying on sparse outcome rewards.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.40408"
+        }
+      ]
+    },
+    {
+      "title": "RECAST: Training-Based Recursive Self-Improvement in VideoLLM",
+      "layer": "Models & Research",
+      "body": "Weijie Zhu, Yuzhe Zhang, et al. — alternating reward learning and teacher-guided optimization yields RECAST-7B, which the authors report leads compared open-source models across nine benchmarks.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.40290"
+        }
+      ]
+    },
+    {
+      "title": "Continuous Learning from Executable Environments",
+      "layer": "Models & Research",
+      "body": "Martin Schroeder — verifying attempts by execution and training small adapters on the verified records raises a 4B model's Lua output-prediction accuracy from 5.05% to 13.24% over four generations.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.40354"
+        }
+      ]
+    },
+    {
+      "title": "PhysDesignBench: Can AI Agents Perform Real-World Physics Engineering Design?",
+      "layer": "Applications & Policy",
+      "body": "Ali Momeni, Babak Rahmani, et al. — across 11 configurations the best overall normalized score is 0.474 and the best engineering pass rate is 19.2%, with reimplementations rarely matching published performance.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.40007"
+        }
+      ]
+    },
+    {
+      "title": "Abliterated, but Better? Paired Evaluations of Cybersecurity Agents",
+      "layer": "Models & Research",
+      "body": "Alan Zabihi, Ismail Pelaseyed — lower refusal rates do not reliably change task success: DeepSeek differences are unresolved, while GLM's abliterated checkpoint solves 36 of 120 CyberGym tasks versus 22 for stock.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.40063"
+        }
+      ]
+    },
+    {
+      "title": "KVSeal: Serving Long-Context LLMs with Losslessly Compressed KV Caches",
+      "layer": "Compute & Infrastructure",
+      "body": "Hangyu Liang, Zeyu Mi — KVSeal makes lossless compression the resident form of the KV cache, using the concentration of BF16 exponents in a fixed-length page format, so accuracy is preserved bit for bit.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.40469"
+        }
+      ]
+    },
+    {
+      "title": "Forget Faster, Think Shorter: Efficient Reasoning from Recurrent Memory in Hybrid Language Models",
+      "layer": "Models & Research",
+      "body": "Md Jueal Mia, M. Hadi Amini — multiplying recurrent decay rates by 2 in Qwen3.5 hybrids shortens thinking by 11.7-18.6% on MATH-500 with no detected accuracy loss.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.40077"
+        }
+      ]
+    },
+    {
+      "title": "Video models are in-context learners",
+      "layer": "Models & Research",
+      "body": "Andreas Hochlehnert, Thaddäus Wiedemer, et al. — off-the-shelf generative video models beat zero-shot performance when given in-context examples, with error rates falling as examples increase.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.40122"
+        }
+      ]
+    },
+    {
+      "title": "TILES: Measuring What Enterprise Context Adds to Frontier Models on Enterprise Transformation Tasks",
+      "layer": "Applications & Policy",
+      "body": "Anirudh Sriram, Kabir Nagrecha, et al. — a curated tenant corpus raises accuracy by 28.9 points with simple retrieval and shrinks the gap between strongest and weakest of five frontier models from 22 points to 8.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.40483"
+        }
+      ]
+    },
+    {
+      "title": "An ICLR Acceptance Says Less Than It Used To",
+      "layer": "Applications & Policy",
+      "body": "Mikhail L. Arbuzov, Sisong Bei, et al. — as reviewed papers grew eightfold from 2023 to 2027, simulations show a paper in the true top tenth being rejected one time in eight in 2023 and one in four in 2027.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.40199"
+        }
+      ]
+    }
+  ],
+  "threads": [
+    {
+      "name": "Coordinated frontier pacing",
+      "update": "Three labs voicing similar self-improvement claims in the same month, per AI Weekly, is convergence on a theme, not evidence of coordinated release timing."
+    },
+    {
+      "name": "Vertical platform plays (labs)",
+      "update": "No new lab product aimed at a vertical; OpenAI's Netomi story is a customer deployment, not a launch."
+    },
+    {
+      "name": "Lab supremacy race",
+      "update": "The self-improvement claims in AI Weekly's issue 545 move the argument from who is ahead to who is accelerating, but they are statements and expectations, with no benchmark ranking changed."
+    },
+    {
+      "name": "Agent misalignment goes public",
+      "update": "Anthropic's reported SEC disclosure and six-week model delay, plus OpenAI's \"High\" self-improvement classification, are new lab disclosures, and OpenAI's shared-standards post adds a governance proposal; the Interactive Monitoring paper adds a questioning-based oversight result."
+    },
+    {
+      "name": "AI misuse: autonomous attack chains",
+      "update": "No new attacker incident; the abliterated-model comparison finds GLM's modified checkpoint solving more CyberGym tasks while DeepSeek's difference is unresolved, and SteeringFrames adds a border-frame jailbreak route."
+    },
+    {
+      "name": "Distillation warfare",
+      "update": "Nothing new from labs or Moonshot; still no Moonshot response."
+    },
+    {
+      "name": "OpenAI monetization",
+      "update": "Nothing on pricing; the pricing ladder stands."
+    },
+    {
+      "name": "Efficiency race",
+      "update": "KVSeal (lossless resident KV compression), FAS-KV, PrefixChain and the decay-rate edit in Forget Faster, Think Shorter all push serving and reasoning cost down, each with its own controls to check."
+    },
+    {
+      "name": "Agentic reliability",
+      "update": "PhysDesignBench's 19.2% best pass rate on real engineering design adds failure evidence alongside Interactive Monitoring's gains from questioning agents mid-run."
+    },
+    {
+      "name": "Provenance & synthetic media",
+      "update": "ArtiFix repairs localized artifacts in generated video, which makes synthetic clips harder to spot; nothing new on detection or watermarking."
+    },
+    {
+      "name": "Institutional defenses against AI slop",
+      "update": "The ICLR paper shows a human institution straining under volume, with acceptance carrying less signal as submissions grew eightfold; the Riemann claim has no new word."
+    },
+    {
+      "name": "Weight-space programming",
+      "update": "Can LLMs Recover Visual Evidence Lost to Token Compression? proposes controls for testing whether LLM-guided weight edits can repair compressed vision models, but reports no results yet."
+    },
+    {
+      "name": "Decision models",
+      "update": "Decision System Engineering models review and hiring procedures as circuits of bias and noise, extending the audit line to how decisions are structured."
+    },
+    {
+      "name": "AI capital and systemic risk",
+      "update": "Nothing new on Anthropic's financing; the reported SEC filing is cited only for its self-improvement language."
+    },
+    {
+      "name": "Nvidia leadership shake-up",
+      "update": "Nothing new; Kress remains interim CEO after Huang's resignation."
+    },
+    {
+      "name": "AI-driven science results",
+      "update": "Nothing new on the Riemann claim; PhysDesignBench measures agents on physics design with modest results, and the least-squares algorithm-discovery paper adds a small tooling result."
+    },
+    {
+      "name": "Recursive self-improvement claims",
+      "update": "AI Weekly's issue 545 and Berman's Suleyman short put Anthropic, OpenAI, Google DeepMind and Microsoft-linked voices on record that self-improvement is starting, while TAME, FRONTIERSD and RECAST show the research side working on the loop itself."
+    }
+  ]
+}
