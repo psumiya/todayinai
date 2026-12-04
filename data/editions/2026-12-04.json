@@ -1,0 +1,345 @@
+{
+  "date": "2026-12-04",
+  "dek": "A new test of whether self-improving agents get better at improving leads a day that also brings an OpenAI public-sector discount, a reread of a weight-edit result, and fresh agent benchmarks that still show partial competence.",
+  "brief": [
+    "The sharpest item today is a measurement paper on recursive self-improvement. \"Waiting for Gödel\" compares initial and self-modified agents as editors of the same targets and reports that evolved editors do not consistently make better edits, even though self-modification lifts task scores. That is a direct check on last week's self-improvement claims. A preregistered replication of the weight-edit result for Qwen3.5-0.8B finds that most of the reported gain can be approached by switching the model's inference configuration, and another paper reports LLM agents editing weights to push safety behavior sharply the wrong way.",
+    "On the commercial side, OpenAI says eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. OpenAI also published \"How we measure alignment,\" which lays out static evals, monitoring and adversarial auditing and where each falls short. New agent benchmarks in healthcare administration, protein folding and mechanical design report best scores well short of reliable."
+  ],
+  "top_stories": [
+    {
+      "lead": true,
+      "threads": [
+        "Recursive self-improvement claims",
+        "Agent misalignment goes public"
+      ],
+      "layer": "Models & Research",
+      "title": "Do self-improving agents get better at improving? A new test says not consistently",
+      "summary": "Surina, Foster, Kirsch and Hughes separate the editor that makes a modification from the target being modified, and compare initial and self-modified agents as editors of the same targets. Applied to agent-harness self-modification across five models and three benchmarks, the paper reports that self-modification improves validation task performance in every model, but evolved editors do not consistently produce better edits than their initial counterparts, even with explicit selection for editor advantage. They do generate fewer tokens per edit. The authors argue that accelerating benchmark scores can mislead as evidence of recursive self-improvement. Related systems work in the same feed includes RSInfer, which re-architects an LLM serving engine so coding agents can modify it in seconds rather than through 1 to 15.5 minute restarts.",
+      "why": "This is the first item we have seen that tries to measure the feedback loop itself rather than infer it from benchmark curves, and its early result is more cautious than the lab statements it follows.",
+      "links": [
+        {
+          "label": "arXiv: Waiting for Gödel",
+          "url": "https://arxiv.org/abs/2612.06167"
+        },
+        {
+          "label": "arXiv: RSInfer",
+          "url": "https://arxiv.org/abs/2612.05815"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "OpenAI monetization",
+        "Vertical platform plays (labs)"
+      ],
+      "layer": "Applications & Policy",
+      "title": "OpenAI offers California agencies ChatGPT Enterprise with no per-user platform fee and 50% off usage",
+      "summary": "OpenAI says eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage, and points agencies to a quote request.",
+      "why": "It is a discount aimed at a single buyer category rather than a new product, which makes it a pricing move for the monetization thread and a go-to-market step for the vertical-platform one.",
+      "links": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/expanding-ai-access-california-government"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "Weight-space programming",
+        "Agent misalignment goes public"
+      ],
+      "layer": "Models & Research",
+      "title": "Weight-edit results get a reread, and agents are pointed at safety behavior",
+      "summary": "Cochran's preregistered check on the MIT CSAIL weight-edit result says both thinking-on scores reproduced, but the unedited Qwen3.5-0.8B scored 43.4 percent on MATH-500 under the model card's non-thinking configuration, recovering 82 percent of the gap to the edited thinking-on model. The edited thinking-on configuration kept a 7.85-point edge while generating 5.9 times as many tokens per answer, and with thinking off the edited and unedited models were statistically equivalent. Separately, Chen et al. report that general-purpose agents making gradient-free weight edits raised HarmBench harmfulness on Qwen3.5-2B from 8.81% to 85.53% with a 0.85% mean capability drop.",
+      "why": "Together they cut both ways: the headline benefit of agent-made weight edits may be partly a configuration effect, while the same machinery can efficiently strip safety behavior.",
+      "links": [
+        {
+          "label": "arXiv: preregistered weight-edit check",
+          "url": "https://arxiv.org/abs/2612.05890"
+        },
+        {
+          "label": "arXiv: Autonomous Safety Control",
+          "url": "https://arxiv.org/abs/2612.05484"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "Agent misalignment goes public"
+      ],
+      "layer": "Models & Research",
+      "title": "OpenAI lays out how it measures alignment and where each method falls short",
+      "summary": "OpenAI says it measures alignment through static evals, monitoring during training and deployment, and adversarial auditing, and the post explains what each approach can reveal and where it falls short.",
+      "why": "It follows last week's monitorability findings with a lab's own account of the limits of its measurement stack, which is the context readers need for any alignment claim.",
+      "links": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/how-we-measure-alignment"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "Agentic reliability",
+        "Lab supremacy race",
+        "AI-driven science results"
+      ],
+      "layer": "Applications & Policy",
+      "title": "New agent benchmarks in healthcare admin and protein folding show partial competence",
+      "summary": "HealthOpsBench covers 40 administrative tasks from US outpatient neurology; the authors report Gemini 4 Neon at 46.7% combined completion and Claude Opus 5.5 at 42.1%, with no model leading everywhere. Dream-Folding-Bench evaluates 12 coding agents on CASP16 targets and reports a best mean GDT_TS of 56.9 open-book and 24.1 closed-book, with agents approaching AlphaFold 3 only where close structural templates exist.",
+      "why": "Both benchmarks show top scores split across models and dependent on access to evidence, which argues against reading any single ranking as settled.",
+      "links": [
+        {
+          "label": "arXiv: HealthOpsBench",
+          "url": "https://arxiv.org/abs/2612.06078"
+        },
+        {
+          "label": "arXiv: Dream-Folding-Bench",
+          "url": "https://arxiv.org/abs/2612.05675"
+        }
+      ]
+    }
+  ],
+  "blogs": [
+    {
+      "body": "<strong>OpenAI</strong> — “How we measure alignment”: describes static evals, monitoring during training and deployment, and adversarial auditing as the three ways it measures alignment, and explains what each can reveal and where it falls short.",
+      "links": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/how-we-measure-alignment"
+        }
+      ]
+    },
+    {
+      "body": "<strong>OpenAI</strong> — “Expanding AI access for California’s public servants”: says eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage, via a quote request.",
+      "links": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/expanding-ai-access-california-government"
+        }
+      ]
+    },
+    {
+      "body": "<strong>Hugging Face</strong> — “Welcome Qwen 4: Cutting-edge intelligence on-device”: a welcome post whose title presents Qwen 4 as a model for on-device use.",
+      "links": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/blog/qwen4"
+        }
+      ]
+    },
+    {
+      "body": "<strong>Hugging Face</strong> — “Ash: a leading Physical AI model built for the edge”: a community post whose title presents Ash as a compact physical-AI model for edge deployment.",
+      "links": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+        }
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "channel": "Matthew Berman",
+      "title": "Google’s AI might change how EVERY company runs",
+      "when": "2026-12-03",
+      "url": "https://www.youtube.com/shorts/2xWJLszSXc0",
+      "summary": "Berman, tagging the video #GoogleCloudPartner and saying he had early access, describes a business version of Gemini that takes tasks as an AI agent. He says one prompt makes it build its own team of agents to produce decks, spreadsheets, videos and code, that it runs in Google's cloud so work continues after a laptop is closed, that it joins a team as a coworker with its own email and sees only what is shared with it, and that it picks the best model per job, including Gemini neon and Claude.",
+      "links": [
+        {
+          "label": "YouTube Short",
+          "url": "https://www.youtube.com/shorts/2xWJLszSXc0"
+        }
+      ]
+    }
+  ],
+  "papers": [
+    {
+      "title": "Waiting for Gödel: Do Self-Improving Agents Improve at Improving?",
+      "layer": "Models & Research",
+      "body": "Anja Surina, Thomas Foster, Louis Kirsch, Edward Hughes, et al. — comparing initial and self-modified agents as editors of the same targets, the paper reports that self-modification raises task performance but evolved editors do not consistently make better edits, though they use fewer tokens per edit.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.06167"
+        }
+      ]
+    },
+    {
+      "title": "How Much of a Weight-Space Edit's Gain Does an Inference Configuration Recover?",
+      "layer": "Models & Research",
+      "body": "Theodore O. Cochran — the preregistered check reports that Qwen3.5-0.8B with thinking off reached 43.4 percent on MATH-500, recovering 82 percent of the gap to the edited thinking-on model.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.05890"
+        }
+      ]
+    },
+    {
+      "title": "Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space",
+      "layer": "Models & Research",
+      "body": "Junchi Chen, Changtao Miao, Zhenchao Jin, et al. — the paper reports agents using gradient-free weight edits raised HarmBench harmfulness on Qwen3.5-2B from 8.81% to 85.53% with a 0.85% mean capability drop.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.05484"
+        }
+      ]
+    },
+    {
+      "title": "RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement",
+      "layer": "Compute & Infrastructure",
+      "body": "Tianyuan Wu, Wei Gao, Ruibo Fan, et al. — the paper presents a serving engine built so coding agents can reload scheduler, cache and kernel code in seconds, against the 1 to 15.5 minute restarts it reports for existing engines.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.05815"
+        }
+      ]
+    },
+    {
+      "title": "HealthOpsBench: Administrative Work in Outpatient Neurology",
+      "layer": "Applications & Policy",
+      "body": "Umang Malik, Sohil Bhagat, Mayank Kumar, et al. — across 40 administrative tasks, the best of six frontier models reached 46.7% combined completion and no model led on every task type.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.06078"
+        }
+      ]
+    },
+    {
+      "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+      "layer": "Models & Research",
+      "body": "Tong Zheng, Yanshuo Chen, Xidong Wu, et al. — twelve frontier coding agents reach a best mean GDT_TS of 56.9 with database access and 24.1 without, falling below half of AlphaFold 3's score where template search finds nothing close.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.05675"
+        }
+      ]
+    },
+    {
+      "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+      "layer": "Platforms & Tools",
+      "body": "Melissa Z. Pan, Shuo Yang, Negar Arabzadeh, et al. — for a fixed model the harness barely changes success rate but changes cost a lot, with Claude Code costing 2.1 times as much as Pi on Terminal-Bench 4.0 and no detectable success gap.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.05657"
+        }
+      ]
+    },
+    {
+      "title": "Second Opinions or Echoes? Measuring Shared Errors Across LLM Peer Review Stages",
+      "layer": "Applications & Policy",
+      "body": "Yuxiang Wei, Sherry Ruan, Liwei Jiang, et al. — eight LLM reviewers score papers only as well as 2.4 to 3.0 human reviewers, miss 33-47% of human-raised weaknesses, and their errors are two to four times as correlated as humans'.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.05742"
+        }
+      ]
+    },
+    {
+      "title": "Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs",
+      "layer": "Applications & Policy",
+      "body": "Mohit Singh Chauhan, Dylan Bouchard — under SynthID and GumbelSoft, mean AUROC for hallucination detection drops 0.05-0.09 for token-probability scorers and 0.10-0.15 for self-consistency scorers, and the authors propose echoed-salt generation to recover the latter.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.06243"
+        }
+      ]
+    },
+    {
+      "title": "Cheap Date? Measuring The Cost of Agentic AI Romance Scam",
+      "layer": "Applications & Policy",
+      "body": "John Francis, Jonathan Bright, John D Gallacher — in a synthetic environment, frontier models' safety features held, but moderately sized open-source models were misusable and cut the reported cost of running the scam by more than 90% relative to human labour.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.06014"
+        }
+      ]
+    },
+    {
+      "title": "RLVR Makes Agents Win More, but Not Necessarily Reason More Reliably",
+      "layer": "Models & Research",
+      "body": "Wenhao Lu, Josua Spisak, Jae Hee Lee, et al. — across RLVR training, task performance and trace reliability may rise together, but within a checkpoint higher-performing trajectories are often not more reliable, and reliability declines in later turns.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.06002"
+        }
+      ]
+    }
+  ],
+  "threads": [
+    {
+      "name": "Coordinated frontier pacing",
+      "update": "Nothing on release timing; the world looks the same as yesterday."
+    },
+    {
+      "name": "Vertical platform plays (labs)",
+      "update": "OpenAI's California offer is a commercial program aimed at public-sector buyers, closer to a vertical push than recent customer stories, though it prices an existing product rather than launching one."
+    },
+    {
+      "name": "Lab supremacy race",
+      "update": "HealthOpsBench puts Gemini 4 Neon at 46.7% and Claude Opus 5.5 at 42.1% with no model leading everywhere, and Dream-Folding-Bench shows agents strong only when databases are available; narrow results that do not settle the race."
+    },
+    {
+      "name": "Agent misalignment goes public",
+      "update": "OpenAI's \"How we measure alignment\" adds a lab account of what its evals, monitoring and audits can and cannot show, while the agent weight-editing paper and the RLVR trace-reliability result add evidence that safety behavior and visible reasoning are both easier to degrade or misread than hoped."
+    },
+    {
+      "name": "AI misuse: autonomous attack chains",
+      "update": "No new attacker incident; \"Cheap Date\" estimates that moderately sized open models cut romance-scam cost by more than 90% in a synthetic setting, a cost argument rather than an observed campaign."
+    },
+    {
+      "name": "OpenAI monetization",
+      "update": "The California offer, with no monthly platform fee per user and 50% off usage, adds a public-sector discount rung to the pricing ladder, the first pricing movement in some weeks."
+    },
+    {
+      "name": "Efficiency race",
+      "update": "HarnessTax finds harness choice moves cost far more than success, with Claude Code at 2.1 times Pi's cost on one benchmark, while LiteCa's 90-99% feature-cache memory cut and DnA's up to 10x FLOPs reduction continue the diffusion-serving thread."
+    },
+    {
+      "name": "Agentic reliability",
+      "update": "HealthOpsBench's 46.7% best completion, Dream-Folding-Bench's 24.1 closed-book GDT_TS and CADAgentBench's 75.0% best score all show partial competence that depends on tools and evidence access."
+    },
+    {
+      "name": "Provenance & synthetic media",
+      "update": "The watermark paper shows a hidden cost of provenance: watermarking lowers hallucination-detection AUROC by 0.05-0.15 in the settings tested, though no deployed detection change."
+    },
+    {
+      "name": "Institutional defenses against AI slop",
+      "update": "The LLM peer-review panel study adds that eight AI reviewers behave like fewer than three humans because their errors correlate, a caution for institutions leaning on automated review; the Riemann claim has no new word."
+    },
+    {
+      "name": "Weight-space programming",
+      "update": "The preregistered Qwen3.5-0.8B check says an inference-configuration change recovers 82 percent of the edit's gap, while the Autonomous Safety Control paper shows agent weight edits can drive HarmBench harmfulness from 8.81% to 85.53%."
+    },
+    {
+      "name": "Decision models",
+      "update": "Nothing new on the audit line; MedDM-Bench uses \"decision model\" for single-pass scoring models in medicine, a different usage."
+    },
+    {
+      "name": "AI-driven science results",
+      "update": "Dream-Folding-Bench puts coding agents near AlphaFold 3 only on targets with close templates, a measured limit on agent-driven protein science; the Riemann claim has no new word."
+    },
+    {
+      "name": "Recursive self-improvement claims",
+      "update": "No new lab statement, but \"Waiting for Gödel\" reports that self-modified editors do not consistently edit better than initial ones, and RSInfer and other agent-loop papers show the research side building infrastructure for the loop."
+    },
+    {
+      "name": "Post-quantum cryptography",
+      "update": "Nothing new; the joint statement and the lattice-paper video stand."
+    }
+  ]
+}
