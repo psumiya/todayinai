@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-05",
+  "dek": "OpenAI and Anthropic say their unreleased models turned up weaknesses in some internet cryptography, while a Berkeley benchmark claims agents now beat the human state of the art on nearly every verified ML task.",
+  "brief": [
+    "OpenAI and Anthropic published matching statements saying researchers at each lab, testing unreleased models, separately found weaknesses in some of the cryptography that protects the internet. Both say NIST's post-quantum standards are unaffected, both have moved their own migration forward, and Anthropic says it has restricted access to the findings and is not publishing methods. It is the clearest case yet of a lab disclosing a security-relevant capability found in pre-release testing.",
+    "BAIR's FantasticML post argues that AI has made little progress in empirical ML because progress there is hard to verify, and presents an expert-verified benchmark meant to fix that. It reports agents beating the human state of the art on nearly every task but few real new mechanisms. A weekly video roundup also shows the public pacing debate (slowing frontier development, a 90-day public release proposal, the case for internal testing) running alongside a busy week of open-weight releases."
+  ],
+  "top_stories": [
+    {
+      "lead": true,
+      "threads": [
+        "Post-quantum cryptography",
+        "AI-driven science results",
+        "Coordinated frontier pacing"
+      ],
+      "layer": "Applications & Policy",
+      "title": "OpenAI and Anthropic say their models found weaknesses in some internet cryptography",
+      "summary": "In matching joint statements, the two labs say researchers at each, while testing unreleased models, separately found weaknesses in some of the cryptography that protects the internet. Anthropic says the weaknesses are in the underlying mathematics and have always existed, that they do not affect NIST's post-quantum standards, and that they are not an immediate threat to the public. It says the findings were reported to the US government, which referred to them in its December 2 announcement. Anthropic says both labs are bringing their own migration to post-quantum cryptography forward to the first half of 2027, with critical systems finishing earlier, and that it has restricted access to the findings, tightened security around its most capable models and is not publishing its methods. It also says the weaknesses are unrelated to its recent lattice-cryptography papers.",
+      "why": "A lab saying its pre-release models found real weaknesses in deployed cryptography, and then withholding the methods, is a concrete case of capability testing shaping what gets disclosed and when.",
+      "links": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+        },
+        {
+          "label": "Anthropic",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "AI-driven science results",
+        "Recursive self-improvement claims",
+        "Agentic reliability",
+        "Institutional defenses against AI slop"
+      ],
+      "layer": "Models & Research",
+      "title": "BAIR's FantasticML: agents beat the human state of the art on nearly every verified ML task",
+      "summary": "BAIR says LLMs have made superhuman progress where results can be verified reliably, such as open problems in mathematics and theoretical computer science, but not in empirical machine learning, and attributes that mainly to a lack of trustworthy verification. It introduces FantasticML, an expert-verified benchmark of 48 tasks at the active frontier of ML research. Each task reproduces competing methods up to the current state of the art, with at least two field experts involved. BAIR reports that under this verification frontier agents surpass the human state of the art on nearly every task. Expert review finds some non-trivial improvements and a few new mechanisms, but most methods exploit existing techniques without diagnosing why existing methods fall short.",
+      "why": "If the benchmark holds up, it gives the self-improvement debate a verified measurement of agents doing ML research, and its split between beating baselines and finding new mechanisms is the detail to watch.",
+      "links": [
+        {
+          "label": "BAIR",
+          "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "Coordinated frontier pacing",
+        "Lab supremacy race",
+        "Efficiency race"
+      ],
+      "layer": "Applications & Policy",
+      "title": "A weekly roundup puts the slow-down debate next to a run of open-weight releases",
+      "summary": "Matthew Berman's weekly news video lists Qwen4-35B-A3B running on a local computer, Amazon Ergo as a trillion-parameter open model, MiniMax M4 benchmarks and pricing, and a preview of NVIDIA's Nemotron 4 Super, followed by a chapter on how far behind open-weight models are. It then covers Dario Amodei on slowing frontier AI development, Dwarkesh Patel's 90-day public release proposal and Jan Leike's case for internal testing, plus developer complaints about using Claude for AI research and Anthropic's response, and closes with the encryption story.",
+      "why": "The video shows the pacing question being argued in public by lab leaders and commentators, while open-weight releases keep the frontier from being only a few labs' decision.",
+      "links": [
+        {
+          "label": "Matthew Berman",
+          "url": "https://www.youtube.com/watch?v=nWHyXioJVzQ"
+        }
+      ]
+    }
+  ],
+  "blogs": [
+    {
+      "body": "<strong>OpenAI and Anthropic</strong> — “Joint statement … on recent advances in cryptography”: both labs say weaknesses found in some online cryptography do not affect NIST's post-quantum standards, support faster adoption of those standards, and say Anthropic has restricted access to the findings and is withholding methods.",
+      "links": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+        },
+        {
+          "label": "Anthropic",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        }
+      ]
+    },
+    {
+      "body": "<strong>BAIR</strong> — “Fantastic ML Discoveries and Where to Find Them”: argues empirical ML lacks breakthroughs because progress is hard to verify, and introduces FantasticML, a 48-task expert-verified benchmark on which BAIR reports agents beat the human state of the art on nearly every task.",
+      "links": [
+        {
+          "label": "BAIR",
+          "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/"
+        }
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "channel": "Matthew Berman",
+      "title": "AI News: One of the Wildest Weeks of the Year",
+      "when": "2026-12-05",
+      "url": "https://www.youtube.com/watch?v=nWHyXioJVzQ",
+      "summary": "A weekly roundup covering open-weight releases (Qwen4-35B-A3B, Amazon Ergo, MiniMax M4, a Nemotron 4 Super preview), a debate on slowing frontier AI development including a 90-day public release proposal and the case for internal testing, developer problems using Claude for AI research, and the encryption story.",
+      "links": []
+    }
+  ],
+  "papers": [],
+  "threads": [
+    {
+      "name": "Coordinated frontier pacing",
+      "update": "No change in release timing, but the Berman roundup shows slowing development, a 90-day public release proposal and internal-testing-first arguments circulating, and Anthropic's statement says it has restricted access to its cryptography findings and tightened security around its most capable models."
+    },
+    {
+      "name": "Vertical platform plays (labs)",
+      "update": "Nothing new; no lab launched a product aimed at a vertical."
+    },
+    {
+      "name": "Lab supremacy race",
+      "update": "The Berman roundup's open-weight releases and its chapter on how far behind open models are keep the race broader than a few labs, but it gives no result that ranks anyone."
+    },
+    {
+      "name": "Agent misalignment goes public",
+      "update": "Nothing new on misalignment evidence; the labs' decision to withhold cryptography methods is a disclosure choice, not a misbehavior finding."
+    },
+    {
+      "name": "AI misuse: autonomous attack chains",
+      "update": "No attacker incident; the joint statement describes capability found in lab testing and kept restricted, and Anthropic argues slowing legitimate research would not stop adversaries from making similar discoveries."
+    },
+    {
+      "name": "OpenAI monetization",
+      "update": "Nothing new; the pricing ladder stands."
+    },
+    {
+      "name": "Efficiency race",
+      "update": "The Berman roundup's local Qwen4-35B-A3B run and MiniMax M4 pricing chapter point to cheaper capable models, but no measured efficiency result arrives today."
+    },
+    {
+      "name": "Agentic reliability",
+      "update": "FantasticML reports agents beating the human state of the art on nearly every verified task, yet expert review finds most methods do not diagnose why existing ones fall short, so competence is again partial."
+    },
+    {
+      "name": "Provenance & synthetic media",
+      "update": "Nothing new; no detection or watermarking change."
+    },
+    {
+      "name": "Institutional defenses against AI slop",
+      "update": "FantasticML's design, with at least two field experts on every task, is an example of human verification used to keep agent claims honest; the Riemann claim has no new word."
+    },
+    {
+      "name": "Weight-space programming",
+      "update": "Nothing new; the weight-edit results stand."
+    },
+    {
+      "name": "Decision models",
+      "update": "Nothing new; the audit line stands."
+    },
+    {
+      "name": "AI-driven science results",
+      "update": "The joint cryptography statement says models found real mathematical weaknesses in deployed cryptography, and FantasticML reports agents beating the human state of the art on verified ML tasks; the Riemann claim has no new word."
+    },
+    {
+      "name": "Recursive self-improvement claims",
+      "update": "FantasticML notes frontier labs track whether models can automate AI research and supplies a verified benchmark for it, with agents reported ahead on nearly every task but few new mechanisms found."
+    },
+    {
+      "name": "Post-quantum cryptography",
+      "update": "OpenAI and Anthropic each say their models found weaknesses in some cryptography, that NIST's post-quantum standards are unaffected, and that they are moving their own migration to the first half of 2027."
+    }
+  ]
+}
