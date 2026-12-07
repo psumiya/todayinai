@@ -18,7 +18,7 @@
 {%- endmacro -%}
 <body id="nlx"><div class="shell"><div class="toolbar"><div class="view-toggle" aria-label="Choose archive view"><button class="view-button active" type="button" data-view="edition" aria-pressed="true">Edition</button><button class="view-button" type="button" data-view="storylines" aria-pressed="false">Storylines</button></div><div class="search-wrap"><input class="global-search" type="search" aria-label="Search all editions" placeholder="Search all editions"><button class="search-clear" type="button" aria-label="Clear search">×</button></div></div>
 <aside class="archive-rail" aria-label="Edition archive"><p class="rail-label">Archive</p><p class="archive-count">{{ editions|length }} editions</p>
-{%- for month, eds in months %}<h2 class="month">{{ month }}</h2><ul class="edition-list">{% for ed in eds %}<li><a href="#edition-{{ ed.date }}" data-edition-target="{{ ed.date }}"{% if ed.latest %} aria-current="page"{% endif %}><span class="edition-day">{{ ed.day }}</span><span class="edition-meta"><strong>{{ ed.weekday }}</strong><small>{{ "Latest edition" if ed.latest else "Previous edition" }}</small></span></a></li>{% endfor %}</ul>{% endfor -%}
+<div class="cal"><div class="cal-head"><button class="cal-nav" type="button" data-cal-step="-1" aria-label="Previous month">‹</button><h2 class="cal-title" aria-live="polite"></h2><button class="cal-nav" type="button" data-cal-step="1" aria-label="Next month">›</button></div><div class="cal-grid" role="grid"></div></div>
 </aside>
 {%- for ed in editions %}
 <main class="edition-panel" data-edition="{{ ed.date }}" id="edition-{{ ed.date }}" aria-label="AI Newsletter — {{ ed.long_date }}"{% if not ed.latest %} hidden{% endif %}>
