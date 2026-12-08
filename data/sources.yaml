@@ -38,12 +38,7 @@ blogs:
     verified: true
   - name: Import AI
     kind: rss
-    url: https://importai.substack.com/feed
-    verified: true
-  - name: The Batch
-    kind: page
-    url: https://www.deeplearning.ai/the-batch/
-    link_pattern: '^(https://www\.deeplearning\.ai)?/the-batch/(issue-|tag/)[a-z0-9-]+/?$'
+    url: https://jack-clark.net/feed/
     verified: true
   - name: AI Weekly
     kind: page
