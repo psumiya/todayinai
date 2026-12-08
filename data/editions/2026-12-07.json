@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-07",
+  "dek": "A video roundup reports that the NSA can now pause frontier models, while two Anthropic posts show how labs have framed pacing and trusted cyber access.",
+  "brief": [
+    "AI Explained's new video reports that frontier models are being paused at the NSA's discretion, with labs arguing over how humans should stay in control. Its description points to Axios and Reuters reporting on the NSA weighing restrictions on AI-powered cryptography work, a report that OpenAI told researchers to steer clear of cryptography-breaking math, and an OpenAI post titled \"People must remain in control of the future\". This extends last week's joint cryptography statement from labs restricting their own findings to a government role in what gets released.",
+    "Two Anthropic posts supply background. Jared Kaplan's post on pacing the frontier argues for using pretraining loss as a pacing measure, with caveats, and says recursive self-improvement without human oversight must be avoided. The expanded Cyber Verification Program sets out three access tiers that give vetted security teams reduced safeguards on Anthropic's most capable models, while generally available models keep conservative cyber safeguards."
+  ],
+  "top_stories": [
+    {
+      "lead": true,
+      "threads": [
+        "Coordinated frontier pacing",
+        "Government gating of frontier models",
+        "Post-quantum cryptography",
+        "AI misuse: autonomous attack chains"
+      ],
+      "layer": "Applications & Policy",
+      "title": "A video reports the NSA is now pausing frontier models, as labs debate how to keep humans in control",
+      "summary": "AI Explained's video says frontier models are now being paused at the NSA's discretion while labs debate mechanisms for keeping humans in control of the future. It draws on Anthropic's proposal, Dario's new essay, OpenAI's \"People must remain in control of the future\" post and leaks reported by The Information. The description cites Axios and Reuters reports on the NSA weighing restrictions on AI-powered cryptography work and an Information report that OpenAI walled off cryptography research. Its chapters cover a possible cap on superintelligence, whether perplexity can be gamed, \"No wall\", and four models of threat. The video also mentions internal model results about how unpredictable the near future may be.",
+      "why": "If the video's account holds, pacing has moved from voluntary lab coordination toward state discretion, and the cryptography findings from last week are the stated trigger.",
+      "links": [
+        {
+          "label": "AI Explained",
+          "url": "https://www.youtube.com/watch?v=S402tNrNeg4"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "Coordinated frontier pacing",
+        "Recursive self-improvement claims"
+      ],
+      "layer": "Models & Research",
+      "title": "Anthropic's Kaplan weighs pretraining loss as a way to pace the frontier",
+      "summary": "In a post the AI Explained video cites as background, Jared Kaplan shares Anthropic's pretraining loss curve in response to OpenAI chief scientist Jakub Pachocki publishing OpenAI's loss trend back to GPT-3.5. Pachocki proposed that labs adopt \"common limits\" based on loss and other measures, and commit not to cross each limit until their ability to understand and monitor AI behavior reaches a milestone. Kaplan says loss is an excellent research tool and a far better capability metric than total training compute, but lists three drawbacks a complete pacing regime would need to mitigate. He writes that, given uncertainties about alignment, recursive self-improvement without human oversight must be avoided. The post itself carries an Oct 24, 2023 date.",
+      "why": "The video's \"can perplexity be gamed?\" chapter suggests this older loss-based pacing idea is back in the current argument over how to set limits.",
+      "links": [
+        {
+          "label": "Anthropic",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "Vertical platform plays (labs)",
+        "AI misuse: autonomous attack chains"
+      ],
+      "layer": "Applications & Policy",
+      "title": "Anthropic expands its Cyber Verification Program into three access tiers",
+      "summary": "Anthropic says the expanded Cyber Verification Program makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals. It has three access tiers, each including its most capable models, named as Claude Opus 5.5, Claude Sonnet 5.5, Claude Mythos 5.1 and future models. The post says it merges Project Glasswing, which gave a group of organizations securing critical software access to Claude Mythos, with the earlier CVP, which gave vetted teams reduced safeguards on Opus and Sonnet. It says generally available models keep conservative cyber safeguards that block most cyber work because the capabilities are dual use. The post is dated Oct 27, 2026.",
+      "why": "A tiered, vetted-access design for one profession is the clearest example of a lab building a vertical offering around a risk, and it is the same trusted-access logic now being applied to cryptography research.",
+      "links": [
+        {
+          "label": "Anthropic",
+          "url": "https://www.anthropic.com/news/cyber-verification-program"
+        }
+      ]
+    }
+  ],
+  "blogs": [],
+  "videos": [
+    {
+      "channel": "AI Explained",
+      "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+      "when": "2026-12-07",
+      "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+      "summary": "The video says frontier models are now being paused at the NSA's discretion while labs debate how to ensure humans control the future. It walks through Anthropic's proposal, Dario's new essay, OpenAI's \"bold move\" and Information leaks, plus internal model results on how unpredictable the near future may be.",
+      "links": []
+    }
+  ],
+  "papers": [],
+  "threads": [
+    {
+      "name": "Coordinated frontier pacing",
+      "update": "The state now appears in the story: AI Explained reports models being paused at the NSA's discretion, and Kaplan's loss-based pacing post is cited as background for how limits might be set."
+    },
+    {
+      "name": "Vertical platform plays (labs)",
+      "update": "Anthropic's expanded Cyber Verification Program, with three access tiers for security professionals, is a lab packaging its most capable models for one profession, though it consolidates existing programs rather than launching a new product."
+    },
+    {
+      "name": "Lab supremacy race",
+      "update": "Nothing new that ranks anyone; today's items are about restriction and access, not results."
+    },
+    {
+      "name": "Agent misalignment goes public",
+      "update": "No new misbehavior evidence; the video's debate over human control mechanisms and Kaplan's alignment-framed pacing post are about governance, not findings."
+    },
+    {
+      "name": "AI misuse: autonomous attack chains",
+      "update": "No attacker incident; the Cyber Verification Program's dual-use framing and the reported restrictions on AI-powered cryptography work are both defenses against misuse that has not been shown."
+    },
+    {
+      "name": "OpenAI monetization",
+      "update": "Nothing new; the pricing ladder stands."
+    },
+    {
+      "name": "Efficiency race",
+      "update": "Nothing new; no measured efficiency result today."
+    },
+    {
+      "name": "Agentic reliability",
+      "update": "Nothing new; the partial-competence picture stands."
+    },
+    {
+      "name": "Provenance & synthetic media",
+      "update": "Nothing new; no detection or watermarking change."
+    },
+    {
+      "name": "Institutional defenses against AI slop",
+      "update": "Nothing new; the Riemann claim has no new word."
+    },
+    {
+      "name": "Weight-space programming",
+      "update": "Nothing new; the weight-edit results stand."
+    },
+    {
+      "name": "Decision models",
+      "update": "Nothing new; the audit line stands."
+    },
+    {
+      "name": "AI-driven science results",
+      "update": "The video's account of OpenAI walling off cryptography-breaking math research suggests the lab treats its math results as sensitive; the Riemann claim has no new word."
+    },
+    {
+      "name": "Recursive self-improvement claims",
+      "update": "Kaplan's post states that recursive self-improvement without human oversight must be avoided, tying the pacing debate directly to this thread, but no new lab claim of the loop closing appears."
+    },
+    {
+      "name": "Post-quantum cryptography",
+      "update": "The cryptography findings have drawn government attention: the video, citing Axios and Reuters, says the NSA is weighing restrictions on AI-powered cryptography work, and that OpenAI has fenced off its research."
+    }
+  ]
+}
