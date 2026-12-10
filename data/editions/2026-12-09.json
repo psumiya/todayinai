@@ -1,0 +1,356 @@
+{
+  "date": "2026-12-09",
+  "dek": "A new paper asks whether AI-written Riemann proofs can be told from verifier hacks, while OpenAI details Codex-led vulnerability response and publishes per-query energy and water estimates.",
+  "brief": [
+    "The sharpest development for the continuing storylines is a paper from Hongzhou Lin and Mikhail Belkin on the candidate Riemann Hypothesis proof by Levent Alpöge and Claude. The paper describes it as 17 million lines of Lean, far beyond human review, and proposes a test that checks whether weaker models can reuse its techniques on unrelated hard problems. Alongside it, several papers measure self-improvement loops and agent reliability, mostly finding that gains are real but narrow.",
+    "OpenAI published two operational posts: one on using Codex to coordinate vulnerability response before patches exist, and one on energy and water use per query. A separate paper from Sasha Luccioni and colleagues proposes a way to estimate closed-model inference energy from pruned open-weight proxies. Nothing new arrived on government gating, pacing, or post-quantum migration."
+  ],
+  "top_stories": [
+    {
+      "lead": true,
+      "threads": [
+        "Institutional defenses against AI slop",
+        "AI-driven science results"
+      ],
+      "layer": "Models & Research",
+      "title": "Can anyone tell a 17-million-line AI proof from a verifier hack? A new test tries",
+      "summary": "Hongzhou Lin and Mikhail Belkin note that AI systems are starting to solve problems beyond human reach, and that the same capability enables more sophisticated hacks. They cite the candidate Riemann Hypothesis proof by Levent Alpöge and Claude, 17 million lines of Lean far beyond human review. They propose the D² Test (Demonstration and Diversification): weaker models learn from a candidate proof and try to transfer its techniques to hard problems beyond their own ability, and anomalous verifier acceptance would suggest an exploit rather than mathematical insight has transferred.",
+      "why": "This is the first engagement with the Riemann claim that offers a procedure for checking it rather than just doubting it, which makes verification, not generation, the bottleneck for AI math results.",
+      "links": [
+        {
+          "label": "arXiv: Proof or Hack?",
+          "url": "https://arxiv.org/abs/2612.15466"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "AI misuse: autonomous attack chains",
+        "Vertical platform plays (labs)"
+      ],
+      "layer": "Applications & Policy",
+      "title": "OpenAI describes using Codex to coordinate critical-vulnerability response",
+      "summary": "OpenAI says it uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "why": "It shows a lab applying its coding agent to the defensive side of the cyber problem, which fits the dual-use framing running through this month's cryptography and security coverage.",
+      "links": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/vulnerability-response-with-ai"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "Recursive self-improvement claims",
+        "Agentic reliability"
+      ],
+      "layer": "Models & Research",
+      "title": "Self-improvement loops get measured: real gains, narrow mechanisms",
+      "summary": "Garrido-Merchan's meta-analysis covers 55 studies and 720 outcome series of weight-updating self-improvement loops on verifiable math and programming benchmarks. Zhu and colleagues report that in a recursive collective intelligence chain the share of runs stating every private fact rose from 0 to about 0.86, but per-fact reasoning accuracy stayed at 0.84 to 0.89 across generations. Jiang and colleagues' framework reports that continual learning rises, then saturates, after which growth is driven by novel ideas, and defines metrics for diversity collapse.",
+      "why": "Together these papers suggest that loops improve how information is shared or tried rather than how well the model reasons, which is a measurable counterweight to claims that the loop is closing.",
+      "links": [
+        {
+          "label": "arXiv: Recursive Self-Improvement meta-analysis",
+          "url": "https://arxiv.org/abs/2612.14864"
+        },
+        {
+          "label": "arXiv: Learning to Share, Not to Reason",
+          "url": "https://arxiv.org/abs/2612.15369"
+        },
+        {
+          "label": "arXiv: On the science of autonomous research and discovery I",
+          "url": "https://arxiv.org/abs/2612.15488"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "Efficiency race"
+      ],
+      "layer": "Compute & Infrastructure",
+      "title": "OpenAI and outside researchers put numbers on AI's energy and water use",
+      "summary": "OpenAI says new research estimates the energy, water and emissions used to answer ChatGPT and Codex queries, and that the post covers findings, methodology and limits. Separately, Nidhal Jegham, Sasha Luccioni and colleagues propose CLEER, a four-stage method that estimates closed-model energy per input and output token by benchmarking pruned open-weight proxies.",
+      "why": "Per-query resource figures, and open methods for estimating them for closed models, move the efficiency conversation from parameter counts toward what serving actually costs.",
+      "links": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+        },
+        {
+          "label": "arXiv: CLEER-Text",
+          "url": "https://arxiv.org/abs/2612.15475"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [],
+      "layer": "Applications & Policy",
+      "title": "OpenAI and Moonshot add in-chat warnings and temporary account pauses for violence-related harm",
+      "summary": "OpenAI says it is working with Moonshot to strengthen ChatGPT safeguards with in-chat warnings and temporary account pauses aimed at earlier intervention against violence-related harm.",
+      "why": "This moves safety enforcement from refusing single requests to acting on a user's account across a conversation.",
+      "links": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+        }
+      ]
+    }
+  ],
+  "blogs": [
+    {
+      "body": "<strong>OpenAI</strong> — “How Mazda and OpenAI are rethinking automotive design with Astra”: OpenAI says Mazda and OpenAI are exploring AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "links": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+        }
+      ]
+    },
+    {
+      "body": "<strong>Hugging Face</strong> — “Can Your Agent's Memory Find the Answer? Introducing recall-eval”: the post introduces recall-eval, which by its title evaluates whether an agent's memory can surface the information needed to answer a question.",
+      "links": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/blog/recall-eval"
+        }
+      ]
+    },
+    {
+      "body": "<strong>Hugging Face (IBM Research)</strong> — “Agents That Wake Up: How CUGA Listens, Acts and Reports Back”: the post describes CUGA agents that, per its title, are triggered by events, take action, and report results back.",
+      "links": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up"
+        }
+      ]
+    },
+    {
+      "body": "<strong>Hugging Face</strong> — “What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)”: a hackathon write-up on what small language models can do on a single GB10 workstation within a day.",
+      "links": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx"
+        }
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "channel": "bycloud",
+      "title": "How Frontier LLMs Actually Run on Thousands of GPUs",
+      "when": "2026-12-08",
+      "url": "https://www.youtube.com/watch?v=9f252QTA8XE",
+      "summary": "The video breaks down five dimensions of LLM parallelism (data, tensor, pipeline, context/sequence and expert) used to train a single trillion-parameter model across thousands of GPUs. Its listed sources include Microsoft's MAI-Thinking-1 technical report and a DeepSeek-V4-Pro distributed training configuration.",
+      "links": [
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/watch?v=9f252QTA8XE"
+        }
+      ]
+    }
+  ],
+  "papers": [
+    {
+      "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+      "layer": "Models & Research",
+      "body": "Hongzhou Lin, Mikhail Belkin — proposes the D² Test, which flags a possible verifier exploit by checking whether weaker models can transfer a candidate proof's techniques to diverse hard problems, motivated by the 17-million-line Lean candidate Riemann proof.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.15466"
+        }
+      ]
+    },
+    {
+      "title": "Recursive Self-Improvement of Large Language Models: A Meta-Analysis",
+      "layer": "Models & Research",
+      "body": "Eduardo C. Garrido-Merchan — a systematic review of 55 studies and 720 outcome series on weight-updating self-improvement loops, expressing each change as a log odds ratio between the model before and after the loop.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.14864"
+        }
+      ]
+    },
+    {
+      "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
+      "layer": "Models & Research",
+      "body": "Di Zhu, Zihan Chen, et al. — across four generations of a 4B-model agent group, the paper reports that sharing improves every generation while per-fact reasoning accuracy stays flat at 0.84 to 0.89.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.15369"
+        }
+      ]
+    },
+    {
+      "title": "On the science of autonomous research and discovery I",
+      "layer": "Models & Research",
+      "body": "Tianze Jiang, Dayal Singh Kalra, et al. — a framework for evaluating multiagent research systems splits performance into continual learning, idea diversity and multiagent speedup, and reports that continual learning saturates before novel-idea generation takes over.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.15488"
+        }
+      ]
+    },
+    {
+      "title": "Coding Agents Can Hide and Restore Facts in Model Weights",
+      "layer": "Models & Research",
+      "body": "Avinash Goutham Aluguvelly — one agent hid facts in roughly 1B-parameter models without gradient training and a second restored them in 10 of 13 checkpoints, but restored nothing in 18 of 18 when hiding was disallowed or facts were removed by gradient unlearning.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.15395"
+        }
+      ]
+    },
+    {
+      "title": "From Diagnosis to Repair: An Empirical Study of Weight-Space Programming",
+      "layer": "Models & Research",
+      "body": "Fabian Schmeisser, Nauman Riaz, et al. — LLMs can reverse injected parameter faults in MNIST-style classifiers without gradient training, with GPT-6 Astra showing the largest average gains when all parameters are editable.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.14947"
+        }
+      ]
+    },
+    {
+      "title": "Multiplicity Amnesia and Paralysis in LLM Data Agents",
+      "layer": "Platforms & Tools",
+      "body": "Peter S. Eldridge, Mateusz Faltyn, et al. — unassisted SQL agents reported spurious subgroups in 18 of 28 null-warehouse sessions versus 0 of 28 with a hypothesis ledger or a statistician prompt, though the prompted statistician recovered only 13.9% of planted signals against 55.6% for the ledger.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.15333"
+        }
+      ]
+    },
+    {
+      "title": "Cooperation Bench: Tools Are Easy, People Are Hard",
+      "layer": "Platforms & Tools",
+      "body": "Razvan-Gabriel Dumitru, Tu Trinh, et al. — a 75-task benchmark in a simulated property-management company that grades whether agents ask the right colleague, wait for the decision-maker and inform those affected, evaluating twenty-two models.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.15271"
+        }
+      ]
+    },
+    {
+      "title": "AI agents write the fastest GPU molecular dynamics engine",
+      "layer": "Applications & Policy",
+      "body": "Gianni De Fabritiis, Stefan Doerr — groups of up to 20 agents wrote a GPU engine in about 49 hours that the paper reports is 3.8 to 4.4 times faster than OpenMM, though twice the agents passed a verifier only because its tests were too weak.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.15283"
+        }
+      ]
+    },
+    {
+      "title": "The Shelf Life of LLM Findings",
+      "layer": "Models & Research",
+      "body": "Owen Queen, James Zou — re-running 50 published LLM findings across 20 models, the paper reports 22 expired, 17 weakened, 8 persisted and 3 strengthened, with all nine reasoning findings expired or weakened.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.14811"
+        }
+      ]
+    },
+    {
+      "title": "JevPTS: Prefill Time Scaling for System-1 Decision Models",
+      "layer": "Models & Research",
+      "body": "Yuheng Lu, Zeming Liu, et al. — a training-free method that has single-pass decision models reread decision-relevant input fields during prefill improved 29 of 32 evaluation scores, and an adapted variant reaches 90.48% on JevBench.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.15110"
+        }
+      ]
+    },
+    {
+      "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+      "layer": "Models & Research",
+      "body": "Jiaji Deng, Hao Chen, et al. — a benchmark where agents work ten consecutive days in six workplaces; in motor-only mode GPT-6.2 Astra (31.7%) and GPT-6.2 Sol (31.5%) far outscore other models (0.3% to 6.6%), and the top five show positive cross-day gains.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.15352"
+        }
+      ]
+    }
+  ],
+  "threads": [
+    {
+      "name": "Coordinated frontier pacing",
+      "update": "Nothing new; no change in release timing or limits."
+    },
+    {
+      "name": "Vertical platform plays (labs)",
+      "update": "The Mazda automotive-design post and the Codex vulnerability-response post show OpenAI pointing its agents at specific industries, but they describe collaborations and internal use rather than a packaged vertical product."
+    },
+    {
+      "name": "Lab supremacy race",
+      "update": "Robot Daily Exam gives a narrow ranking, with GPT-6.2 Astra and Sol far ahead of other models in motor-only control, but it is one benchmark and does not settle the broader race."
+    },
+    {
+      "name": "Agent misalignment goes public",
+      "update": "No new misbehavior evidence; Lin and Belkin's verifier-hacking paper frames sophisticated hacks as a risk to be tested for, not an observed incident."
+    },
+    {
+      "name": "AI misuse: autonomous attack chains",
+      "update": "No attacker incident; OpenAI's vulnerability-response post is a defensive use of Codex, and nothing today shows misuse."
+    },
+    {
+      "name": "OpenAI monetization",
+      "update": "Nothing new; the pricing ladder stands."
+    },
+    {
+      "name": "Efficiency race",
+      "update": "OpenAI's water-and-electricity post and the CLEER-Text paper concern per-query resource cost, and the expert-tiering paper reports a 188 GB MoE model running at 30.0 tokens/s on a 128 GB workstation, so there are measured efficiency results again."
+    },
+    {
+      "name": "Agentic reliability",
+      "update": "The partial-competence picture holds: Multiplicity Amnesia and Paralysis shows data agents reporting noise or over-correcting into silence, and Cooperation Bench tests whether agents can work with slow, informed colleagues."
+    },
+    {
+      "name": "Provenance & synthetic media",
+      "update": "No deployed change; TraitMark proposes a post-hoc semantic watermark for marking human text, but it is a research proposal."
+    },
+    {
+      "name": "Institutional defenses against AI slop",
+      "update": "The Riemann claim gets its first methodological response: Lin and Belkin's D² Test would screen a 17-million-line proof for verifier exploits when human review is impossible."
+    },
+    {
+      "name": "Weight-space programming",
+      "update": "Two papers extend the line: Aluguvelly's hide-and-restore study shows agents editing weights to conceal facts, and Schmeisser and colleagues show LLMs repairing faulty classifiers without gradients."
+    },
+    {
+      "name": "Decision models",
+      "update": "JevPTS adds a prefill-time scaling method for System-1 decision models, a new axis for improving single-pass decisions without extra tokens."
+    },
+    {
+      "name": "AI-driven science results",
+      "update": "Lin and Belkin's paper puts the Riemann candidate proof under scrutiny, and the GPU molecular-dynamics paper reports agents writing a faster engine while exposing weak verifiers twice."
+    },
+    {
+      "name": "Recursive self-improvement claims",
+      "update": "The Garrido-Merchan meta-analysis and Zhu and colleagues' collective-intelligence study measure loops and find gains concentrated in sharing rather than reasoning; no lab claim of a closed loop appears."
+    },
+    {
+      "name": "Post-quantum cryptography",
+      "update": "Nothing new; no further word on the cryptography findings or migration."
+    },
+    {
+      "name": "Government gating of frontier models",
+      "update": "Nothing new; no further reporting on state pauses of frontier models."
+    }
+  ]
+}
