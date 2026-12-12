@@ -11,6 +11,7 @@ import json
 import os
 import re
 import sys
+import time
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -95,12 +96,21 @@ def ask_model(date, items, threads, editions, feedback=None):
     messages = [{"role": "user", "content": "Today's input:\n" + json.dumps(payload, ensure_ascii=False)}]
     if feedback:
         messages[0]["content"] += "\n\nYour previous submission was rejected. Fix exactly these problems:\n- " + "\n- ".join(feedback)
-    with anthropic.Anthropic().messages.stream(
-        model=MODEL, max_tokens=64000, system=system, messages=messages,
-        output_config={"format": {"type": "json_schema", "schema": api_schema(TOOL["input_schema"])}},
-    ) as stream:
-        resp = stream.get_final_message()
-        request_id = stream.response.headers.get("request-id")
+    for attempt in range(4):
+        try:
+            with anthropic.Anthropic().messages.stream(
+                model=MODEL, max_tokens=64000, system=system, messages=messages,
+                output_config={"format": {"type": "json_schema", "schema": api_schema(TOOL["input_schema"])}},
+            ) as stream:
+                resp = stream.get_final_message()
+                request_id = stream.response.headers.get("request-id")
+            break
+        except anthropic.WorkloadIdentityError as e:
+            if attempt == 3:
+                raise
+            wait = 15 * 2 ** attempt
+            print(f"token exchange failed, retrying in {wait}s: {e}", file=sys.stderr)
+            time.sleep(wait)
     if resp.stop_reason != "end_turn":
         raise RuntimeError(f"model stopped with {resp.stop_reason} (request {request_id})")
     u = resp.usage
