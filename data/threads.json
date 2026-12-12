@@ -2,12 +2,12 @@
   "Coordinated frontier pacing": {
     "started": "2026-09-17",
     "color": "#ff6748",
-    "last_update": "2026-12-07"
+    "last_update": "2026-12-11"
   },
   "Vertical platform plays (labs)": {
     "started": "2026-09-19",
     "color": "#b07a2d",
-    "last_update": "2026-12-09"
+    "last_update": "2026-12-11"
   },
   "Tiered bio-capability access": {
     "started": "2026-09-18",
@@ -18,17 +18,17 @@
   "Lab supremacy race": {
     "started": "2026-09-16",
     "color": "#2aa8c7",
-    "last_update": "2026-12-09"
+    "last_update": "2026-12-11"
   },
   "Agent misalignment goes public": {
     "started": "2026-09-16",
     "color": "#e6aa22",
-    "last_update": "2026-12-09"
+    "last_update": "2026-12-11"
   },
   "AI misuse: autonomous attack chains": {
     "started": "2026-09-16",
     "color": "#e95375",
-    "last_update": "2026-12-09"
+    "last_update": "2026-12-11"
   },
   "Distillation warfare": {
     "started": "2026-09-20",
@@ -39,22 +39,22 @@
   "OpenAI monetization": {
     "started": "2026-09-16",
     "color": "#27a97b",
-    "last_update": "2026-12-04"
+    "last_update": "2026-12-11"
   },
   "Efficiency race": {
     "started": "2026-09-16",
     "color": "#438fe5",
-    "last_update": "2026-12-09"
+    "last_update": "2026-12-11"
   },
   "Agentic reliability": {
     "started": "2026-09-16",
     "color": "#9079d4",
-    "last_update": "2026-12-09"
+    "last_update": "2026-12-11"
   },
   "Provenance & synthetic media": {
     "started": "2026-09-16",
     "color": "#ec7b41",
-    "last_update": "2026-12-09"
+    "last_update": "2026-12-11"
   },
   "Uncensored open-weight ecosystem": {
     "started": "2026-09-22",
@@ -71,7 +71,7 @@
     "started": "2026-11-11",
     "color": "#d2563b",
     "active": true,
-    "last_update": "2026-12-09"
+    "last_update": "2026-12-11"
   },
   "Decision models": {
     "started": "2026-11-13",
@@ -95,13 +95,13 @@
     "started": "2026-11-24",
     "color": "#c98a1b",
     "active": true,
-    "last_update": "2026-12-09"
+    "last_update": "2026-12-11"
   },
   "Recursive self-improvement claims": {
     "started": "2026-11-30",
     "color": "#d14f8a",
     "active": true,
-    "last_update": "2026-12-09"
+    "last_update": "2026-12-11"
   },
   "Post-quantum cryptography": {
     "started": "2026-12-03",
