@@ -2,7 +2,7 @@
   "Coordinated frontier pacing": {
     "started": "2026-09-17",
     "color": "#ff6748",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-13"
   },
   "Vertical platform plays (labs)": {
     "started": "2026-09-19",
@@ -18,17 +18,17 @@
   "Lab supremacy race": {
     "started": "2026-09-16",
     "color": "#2aa8c7",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-13"
   },
   "Agent misalignment goes public": {
     "started": "2026-09-16",
     "color": "#e6aa22",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-13"
   },
   "AI misuse: autonomous attack chains": {
     "started": "2026-09-16",
     "color": "#e95375",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-13"
   },
   "Distillation warfare": {
     "started": "2026-09-20",
@@ -54,7 +54,7 @@
   "Provenance & synthetic media": {
     "started": "2026-09-16",
     "color": "#ec7b41",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-13"
   },
   "Uncensored open-weight ecosystem": {
     "started": "2026-09-22",
@@ -113,6 +113,6 @@
     "started": "2026-12-07",
     "color": "#7f8c3a",
     "active": true,
-    "last_update": "2026-12-07"
+    "last_update": "2026-12-13"
   }
 }

@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-13",
+  "dek": "Real-world attacks built on a free AI pentesting tool dominate the day, while Anthropic deepens its ties to Singapore's government.",
+  "brief": [
+    "The sharpest development is in AI-enabled intrusion. AI Weekly's cyber report says a free agent-coordination tool called ARTEX, published in July, is now behind a large share of AI hacking activity, with Cloudflare, the FBI, Seoul police and CrowdStrike all cited as sources. That moves the misuse storyline from warnings to documented incidents, and the report says Maryland has declared a state of emergency over AI-driven attacks.",
+    "Elsewhere, Anthropic describes a new Singapore office and an MOU with the government covering AI safety, security and model evaluation. Matthew Berman's latest video points to a Dwarkesh Patel argument that labs should release their internal models. Neither changes release timing or benchmark standings."
+  ],
+  "top_stories": [
+    {
+      "lead": true,
+      "threads": [
+        "AI misuse: autonomous attack chains"
+      ],
+      "layer": "Applications & Policy",
+      "title": "A free AI pentesting tool is now driving real intrusions, AI Weekly reports",
+      "summary": "AI Weekly says ARTEX, a free tool that coordinates AI agents for penetration testing, was published on GitHub on July 26 and was in attackers' hands within weeks. It cites Cloudflare saying that by Nov. 12 ARTEX and tools built from its code made up more than 60% of the AI hacking tools it could identify, with daily requests from such tools up 30 times since Oct. 1. It also reports that Seoul police arrested the leader of a gang behind breaches of more than 90 organizations and 8.2 million records, most carried out with ARTEX. According to the newsletter, the FBI said some intrusions went from first contact to administrator access in under three hours and that more than 1,600 ARTEX control panels were exposed online. It adds that CrowdStrike said China-linked spies pointed a free AI tool at about 290 organizations, that a security firm recovered logs of an AI agent that spent 54 hours inside a financial company, and that Maryland declared a state of emergency over AI-driven attacks. The developer removed the code on Oct. 8, and the report says that did not matter because copies and renamed versions spread.",
+      "why": "After months of warnings and defensive use cases, this is the first set of attributed attacker incidents in the misuse thread, and it shows open tooling cannot be recalled once released.",
+      "links": [
+        {
+          "label": "AI Weekly, Issue 547",
+          "url": "https://aiweekly.co/issues/point-and-click-hacking-is-here-what-free-ai-tools-can-and"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [],
+      "layer": "Applications & Policy",
+      "title": "Anthropic opens a Singapore office and signs an AI safety MOU with the government",
+      "summary": "Anthropic says its new Singapore office is its fifth in Asia-Pacific. It also signed a Memorandum of Understanding with Singapore's Ministry of Digital Development and Information, signed by Permanent Secretary Kai Fong Chng and co-founder Ben Mann at Singapore International Cyber Week. Anthropic says the MOU sets out cooperation on AI safety, security and model evaluation, research on AI adoption and its impact, and responsible adoption across the public and private sectors. It names GovTech Singapore, Grab and DBS as customers using Claude.",
+      "why": "The agreement ties a frontier lab to a government's model-testing work, an example of the state-lab evaluation relationships that any pacing or gating regime would depend on, though nothing here restricts a release.",
+      "links": [
+        {
+          "label": "Anthropic",
+          "url": "https://www.anthropic.com/news/singapore-office-opening"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "Coordinated frontier pacing"
+      ],
+      "layer": null,
+      "title": "Berman argues Anthropic is further ahead than assumed, citing Amodei and a call to release internal models",
+      "summary": "Matthew Berman's video, titled \"Anthropic Is WAY Further Ahead Than We Thought,\" links to Dario Amodei's 60 Minutes appearance and to a Dwarkesh Patel piece titled \"Anthropic & OpenAI should release their secret internal models.\" The description gives no detail beyond those references.",
+      "why": "The framing, that the public sees a lagging version of what labs run internally, bears on pacing debates because any rule keyed to released models would miss that gap.",
+      "links": [
+        {
+          "label": "Matthew Berman",
+          "url": "https://www.youtube.com/watch?v=ykamGE8Eghg"
+        }
+      ]
+    }
+  ],
+  "blogs": [
+    {
+      "body": "<strong>AI Weekly</strong> — “Point-and-click hacking is here: what free AI tools can and can't do”: argues that AI penetration-testing tools have lowered the skill needed to break into organizations, pointing to ARTEX usage data from Cloudflare and the FBI, and previews what security agencies expect by 2028.",
+      "links": [
+        {
+          "label": "AI Weekly",
+          "url": "https://aiweekly.co/issues/point-and-click-hacking-is-here-what-free-ai-tools-can-and"
+        }
+      ]
+    },
+    {
+      "body": "<strong>Anthropic</strong> — “Anthropic opens Singapore office and signs MOU with the Government of Singapore”: describes a new regional office and a cooperation agreement on AI safety, security, model evaluation and responsible adoption.",
+      "links": [
+        {
+          "label": "Anthropic",
+          "url": "https://www.anthropic.com/news/singapore-office-opening"
+        }
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "channel": "Matthew Berman",
+      "title": "Anthropic Is WAY Further Ahead Than We Thought",
+      "when": "2026-12-13",
+      "url": "https://www.youtube.com/watch?v=ykamGE8Eghg",
+      "summary": "Berman points to Dario Amodei's 60 Minutes interview and a Dwarkesh Patel argument that Anthropic and OpenAI should release their internal models.",
+      "links": []
+    },
+    {
+      "channel": "Matthew Berman",
+      "title": "I Made These Games With OpenAI’s New Model",
+      "when": "2026-12-12",
+      "url": "https://www.youtube.com/shorts/FojluAGKOqU",
+      "summary": "A short in which Berman shows games he made with OpenAI's new model, per the title.",
+      "links": []
+    }
+  ],
+  "papers": [],
+  "threads": [
+    {
+      "name": "Coordinated frontier pacing",
+      "update": "No change in release timing or limits. Berman's video frames a debate over whether labs should release internal models, and Anthropic's Singapore MOU covers model evaluation, but neither alters pacing."
+    },
+    {
+      "name": "Vertical platform plays (labs)",
+      "update": "Nothing new; Anthropic's Singapore post lists government and banking customers but describes no packaged vertical product."
+    },
+    {
+      "name": "Lab supremacy race",
+      "update": "Nothing ranked today. Berman's short on games made with OpenAI's new model is a demonstration, not a benchmark."
+    },
+    {
+      "name": "Agent misalignment goes public",
+      "update": "No new misbehavior evidence today."
+    },
+    {
+      "name": "AI misuse: autonomous attack chains",
+      "update": "The thread's first documented attacker incidents. AI Weekly reports ARTEX driving intrusions at scale: over 60% of identified AI hacking tools per Cloudflare, a Seoul gang arrest over 90-plus breaches, FBI-reported administrator access in under three hours, and a 54-hour agent intrusion at a financial company. It also says Maryland declared a state of emergency."
+    },
+    {
+      "name": "OpenAI monetization",
+      "update": "Nothing new; the pricing ladder stands."
+    },
+    {
+      "name": "Efficiency race",
+      "update": "Nothing new today."
+    },
+    {
+      "name": "Agentic reliability",
+      "update": "Nothing new; the partial-competence picture holds. The 54-hour intrusion log in AI Weekly shows agents sustaining long tasks, but it is a security anecdote, not a reliability measurement."
+    },
+    {
+      "name": "Provenance & synthetic media",
+      "update": "No deployed change today."
+    },
+    {
+      "name": "Institutional defenses against AI slop",
+      "update": "Nothing new; the Riemann claim has no further word."
+    },
+    {
+      "name": "Weight-space programming",
+      "update": "Nothing new today."
+    },
+    {
+      "name": "Decision models",
+      "update": "Nothing new; the audit line stands."
+    },
+    {
+      "name": "AI-driven science results",
+      "update": "Nothing new today."
+    },
+    {
+      "name": "Recursive self-improvement claims",
+      "update": "Nothing new; no lab claim of a closed loop appears."
+    },
+    {
+      "name": "Post-quantum cryptography",
+      "update": "Nothing new on the findings or migration."
+    },
+    {
+      "name": "Government gating of frontier models",
+      "update": "No new reporting on state pauses of frontier models. Maryland's emergency declaration, as AI Weekly reports it, concerns AI-driven attacks rather than gating models."
+    }
+  ]
+}
