@@ -1,0 +1,362 @@
+{
+  "date": "2026-12-15",
+  "dek": "OpenAI says it will not pursue full recursive self-improvement while new papers keep building and auditing self-improvement loops, and an insurance framing for losing control of lab agents arrives alongside it.",
+  "brief": [
+    "OpenAI published a statement on how it plans to keep AI research under human direction, saying it will not pursue full recursive self-improvement. It is the first lab position on a storyline that, until now, ran on risk ratings and benchmarks. A companion essay by Dean Ball asks whether insurers could price the risk of losing control of frontier agents inside research labs, and Ollive AI's customer story describes an insurance layer for AI liability built on OpenAI's Decisions API.",
+    "The research side keeps measuring the loop. New papers build a self-improving model-development system (Zevo), test whether self-improvement cuts agent token costs, and benchmark agents at auditing the RL environments that self-improvement relies on. Elsewhere, OpenAI introduced Skydive, which lets ChatGPT operate a Mac, and coding-agent and PCB-layout benchmarks add more evidence of silent failures behind passing checks."
+  ],
+  "top_stories": [
+    {
+      "lead": true,
+      "threads": [
+        "Recursive self-improvement claims",
+        "Coordinated frontier pacing"
+      ],
+      "layer": "Applications & Policy",
+      "title": "OpenAI says it will keep AI research under human direction and will not pursue full recursive self-improvement",
+      "summary": "OpenAI's post \"Preserving human understanding in the age of superintelligence\" outlines how it plans to keep AI research under human direction and explains why it will not pursue full recursive self-improvement.",
+      "why": "This is a lab stating a position on the self-improvement loop rather than a risk rating or benchmark, and it gives the other labs' claims something concrete to be read against.",
+      "links": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/preserving-human-understanding"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "Decision models",
+        "Agent misalignment goes public"
+      ],
+      "layer": "Applications & Policy",
+      "title": "Insurance for loss-of-control risk gets an essay and a first customer story",
+      "summary": "In an OpenAI-hosted essay, Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs. A separate OpenAI customer story says Ollive AI is building an insurance layer for AI liability, using the Decisions API to flag potential violations and Codex to test fixes.",
+      "why": "If risk can be priced, outside assessment becomes a commercial requirement rather than a lab choice, and the Decisions API story suggests a decision-model product is already being used for that purpose.",
+      "links": [
+        {
+          "label": "OpenAI — Is insurance the answer?",
+          "url": "https://openai.com/index/is-insurance-the-answer"
+        },
+        {
+          "label": "OpenAI — Ollive AI",
+          "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "Recursive self-improvement claims"
+      ],
+      "layer": "Models & Research",
+      "title": "Three papers build or audit self-improvement loops, with narrow results",
+      "summary": "Zevo reports completing 139 training iterations over 3,224 GPU-hours across 14 runs of autonomous model improvement. A token-efficiency study reports that three of 15 method-benchmark pairs used fewer tokens at equal or higher quality, with AFlow cutting use by 79.7% on HotpotQA. RSI-Audit reports that the best of 26 frontier agents reaches 57.5% Pass@1 at about $111 per audit of unfair tests in RL environments.",
+      "why": "The loop is being built piece by piece, and the audit result suggests the weak link is checking the environments that supply the training signal.",
+      "links": [
+        {
+          "label": "Zevo (arXiv)",
+          "url": "https://arxiv.org/abs/2612.22933"
+        },
+        {
+          "label": "RSI token efficiency (arXiv)",
+          "url": "https://arxiv.org/abs/2612.22689"
+        },
+        {
+          "label": "RSI-Audit (arXiv)",
+          "url": "https://arxiv.org/abs/2612.22670"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "OpenAI monetization",
+        "Agentic reliability"
+      ],
+      "layer": "Platforms & Tools",
+      "title": "OpenAI introduces Skydive, letting ChatGPT see and operate a Mac",
+      "summary": "OpenAI says Skydive lets ChatGPT see and operate your Mac in real time, taking typed or voice instructions that the user can guide while it works.",
+      "why": "It moves ChatGPT from advising to acting on a user's own machine, which raises the stakes on the reliability gaps measured in today's benchmarks; the post gives no pricing.",
+      "links": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive"
+        }
+      ]
+    }
+  ],
+  "blogs": [
+    {
+      "body": "<strong>OpenAI</strong> — “Preserving human understanding in the age of superintelligence”: lays out how OpenAI intends to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "links": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/preserving-human-understanding"
+        }
+      ]
+    },
+    {
+      "body": "<strong>OpenAI</strong> — “Is insurance the answer?”: Dean Ball examines how insurers could use independent assessments to price the risk of losing control of frontier agents inside research labs.",
+      "links": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/is-insurance-the-answer"
+        }
+      ]
+    },
+    {
+      "body": "<strong>OpenAI</strong> — “Meet Skydive”: describes a ChatGPT feature that sees and operates a Mac in real time from typed or voice instructions.",
+      "links": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive"
+        }
+      ]
+    },
+    {
+      "body": "<strong>OpenAI</strong> — “Ollive AI keeps agents in check with the Decisions API and Codex”: says Ollive AI is building an insurance layer for AI liability, using the Decisions API to flag potential violations and Codex to test fixes.",
+      "links": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
+        }
+      ]
+    },
+    {
+      "body": "<strong>BAIR</strong> — “Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization”: reports that neurons recurring across language and vision models follow a sublinear power law in model size, becoming more selective with scale while a growing non-Rosetta population stays polysemantic, and ties this to an analytical model of superposition.",
+      "links": [
+        {
+          "label": "BAIR",
+          "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/"
+        }
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "channel": "Two Minute Papers",
+      "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+      "when": "2026-12-14",
+      "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
+      "summary": "The video covers DeepMind's AlphaFold Kinome work on mapping the internal wiring of the cell, pointing to the paper and to earlier interviews with Hassabis, Jumper and Kohli.",
+      "links": []
+    },
+    {
+      "channel": "Matthew Berman",
+      "title": "What xQc Gets Right About AI",
+      "when": "2026-12-15",
+      "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo",
+      "summary": "Berman breaks down how streamer xQc builds games with AI agents, including telling them to \"swarm,\" translating his own prompts and demonstrating movement for the AI. The chapters also cover a warning about running 128 subagents and a discussion of jobs.",
+      "links": []
+    },
+    {
+      "channel": "AI Jason",
+      "title": "SaaS is officially dead...1 prompt to make your own app stack",
+      "when": "2026-12-14",
+      "url": "https://www.youtube.com/watch?v=gLwz6-wDPt0",
+      "summary": "The video pitches building a personal app stack from a single prompt, pointing viewers to the EveryApp repository.",
+      "links": []
+    }
+  ],
+  "papers": [
+    {
+      "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
+      "layer": "Models & Research",
+      "body": "Haoyan Yang, Sai Akhil Kogilathota, et al. — a multi-agent system runs the full model-improvement lifecycle, completing 139 training iterations over 3,224 GPU-hours across 14 runs, with a benchmark defining four levels of training autonomy.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.22933"
+        }
+      ]
+    },
+    {
+      "title": "Evaluating Recursive Self-Improvement for Agent Token Efficiency",
+      "layer": "Models & Research",
+      "body": "Junle Li, Weijian Deng, et al. — self-improvement methods cut token use at equal or higher quality in three of 15 method-benchmark pairs, with AFlow cutting 79.7% on HotpotQA.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.22689"
+        }
+      ]
+    },
+    {
+      "title": "RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement",
+      "layer": "Models & Research",
+      "body": "Zhengyan Shi, Yixuan Su, et al. — on 40 environments, the top of 26 frontier agents reaches 57.5% Pass@1 at about $111 per audit in finding unfair tests.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.22670"
+        }
+      ]
+    },
+    {
+      "title": "Weight-Space Programming Needs a Standard Library",
+      "layer": "Platforms & Tools",
+      "body": "Chandrahas Aroori, Kirah Sapong — an open toolkit of static-algebra primitives lifts Claude Sonnet 5.5 on reasoning-loop repair from 0.110 to 0.542 across 222 verified runs on WeightBench tasks.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.22773"
+        }
+      ]
+    },
+    {
+      "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
+      "layer": "Applications & Policy",
+      "body": "Yifei Li, Zhehao Yin, et al. — across 19 models, the strongest resolve under 60% of 200 tasks, and 72.0% of failures are silent quantitative or regression violations.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.21946"
+        }
+      ]
+    },
+    {
+      "title": "DeepPCB: Can AI Models Function as Practical PCB Co-Designers?",
+      "layer": "Applications & Policy",
+      "body": "Loren Ashfield, Daniel Rupawalla — 97% of 672 layouts pass the automated design-rule check, but only 31% meet every engineering criterion, and the best model manages 44%.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.22897"
+        }
+      ]
+    },
+    {
+      "title": "NoSeam: Exposing a Detection Gap in Whole-Frame Person Editing",
+      "layer": "Applications & Policy",
+      "body": "Yanan Wang, Tianyi Wang, et al. — the four strongest paste-back forgery detectors fall from 67.2% recall to 21.9% on whole-frame head swaps.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.22751"
+        }
+      ]
+    },
+    {
+      "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
+      "layer": "Data",
+      "body": "Bihe Zhao, Xun Wang, et al. — DreamPrint watermarks a world model so that agents trained inside it can later be traced by querying the agent alone, with high detection at low false-positive rates across five world models.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.22953"
+        }
+      ]
+    },
+    {
+      "title": "Reins: Agentic Autonomous Driving",
+      "layer": "Models & Research",
+      "body": "Ellington Kirby, Elias Ramzi, et al. — a general-purpose agent with tools drives competitively from sensors alone, and the paper reports Gemini 4 Neon ahead of GPT-6.2 Sol and Claude Opus 5.5 on camera-only Bench2Drive.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.22840"
+        }
+      ]
+    },
+    {
+      "title": "KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents",
+      "layer": "Compute & Infrastructure",
+      "body": "Wenhui Sun, Ming Zhao, et al. — a learned eviction controller removes roughly 60% of the KV cache while matching full-KV pass rate on SWE-Bench Pro V2 with modest trajectory overhead.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.22802"
+        }
+      ]
+    },
+    {
+      "title": "Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls",
+      "layer": "Platforms & Tools",
+      "body": "Xinhua Xiao — among 2,639 public hook scripts, the paper finds 10 source-verified injection cases and static fail-open patterns in 16.0%, and a denied tool call can still leave an unauthorized change in place.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.22175"
+        }
+      ]
+    },
+    {
+      "title": "Benchmarking hosted and local System One models on regulated and sensitive text",
+      "layer": "Platforms & Tools",
+      "body": "Shaman Narayanasamy — two open 27B System One models match the hosted Jev on pooled AUROC within about 0.005 across 13 datasets, while models under 1B trail badly.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.22646"
+        }
+      ]
+    }
+  ],
+  "threads": [
+    {
+      "name": "Coordinated frontier pacing",
+      "update": "No change in release timing or limits. OpenAI's human-direction post and the insurance essay add proposals for oversight and risk pricing, but neither is a pacing rule."
+    },
+    {
+      "name": "Vertical platform plays (labs)",
+      "update": "Nothing packaged today. The Ollive AI, MIXI and CodeRabbit stories show customers building on Codex and the Decisions API, not a lab shipping a vertical product."
+    },
+    {
+      "name": "Lab supremacy race",
+      "update": "Nothing ranked at lab level. The Reins paper puts Gemini 4 Neon ahead of GPT-6.2 Sol and Claude Opus 5.5 on camera-only driving, a single narrow benchmark."
+    },
+    {
+      "name": "Agent misalignment goes public",
+      "update": "No new misbehavior in the wild. Dean Ball's essay frames loss of control inside labs as a priceable risk, and an agent-targeted social-engineering paper reports Authority prompts reaching a 67.2% attack success rate on a GPT-4o baseline."
+    },
+    {
+      "name": "AI misuse: autonomous attack chains",
+      "update": "No new attacker incident. \"Who Guards the Guard?\" finds fail-open patterns in 16.0% of public coding-agent hook scripts, a defensive gap rather than a documented attack."
+    },
+    {
+      "name": "OpenAI monetization",
+      "update": "Nothing new; Skydive's announcement text carries no pricing, so the ladder stands."
+    },
+    {
+      "name": "Efficiency race",
+      "update": "KV-Cheese reports evicting roughly 60% of the KV cache while matching full-KV pass rate, and DEFECT holds retrieval quality at 2.13 bits per element."
+    },
+    {
+      "name": "Agentic reliability",
+      "update": "The partial-competence picture holds and sharpens around silent failure: SWE-Quant finds 72.0% of failures are silent quantitative violations, and DeepPCB finds 97% of layouts pass design-rule checks while only 31% meet every criterion."
+    },
+    {
+      "name": "Provenance & synthetic media",
+      "update": "Detection lag shows again: NoSeam reports the strongest paste-back detectors dropping from 67.2% to 21.9% recall on whole-frame edits, while DreamPrint offers watermark tracing for world-model-trained agents. Nothing deployed."
+    },
+    {
+      "name": "Institutional defenses against AI slop",
+      "update": "Nothing new; the Riemann claim has no further word."
+    },
+    {
+      "name": "Weight-space programming",
+      "update": "The line gets tooling: wsp_toolkit supplies primitives that lift coding agents on WeightBench tasks, and no run that called them triggered a forward-chain quarantine."
+    },
+    {
+      "name": "Decision models",
+      "update": "The line moves from audit to use. Ollive AI says it is using the Decisions API to flag violations, and a benchmark finds two open 27B System One models matching the hosted Jev on pooled AUROC."
+    },
+    {
+      "name": "AI-driven science results",
+      "update": "Two Minute Papers covers DeepMind's AlphaFold Kinome work, and an automated experiment-design paper reports a quantum telescope scheme reaching 72.1% of available phase information; neither touches the Riemann claim."
+    },
+    {
+      "name": "Recursive self-improvement claims",
+      "update": "OpenAI states it will not pursue full recursive self-improvement, the first lab position on the loop. Zevo, the token-efficiency study and RSI-Audit show it being built and audited in narrow pieces, not closed."
+    },
+    {
+      "name": "Post-quantum cryptography",
+      "update": "Nothing new on the findings or migration."
+    },
+    {
+      "name": "Government gating of frontier models",
+      "update": "Nothing new; no further reporting on state pauses of frontier models."
+    }
+  ]
+}
