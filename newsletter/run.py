@@ -83,6 +83,23 @@ def api_schema(s):
     return out
 
 
+def refresh_identity_token():
+    url = os.environ.get("ACTIONS_ID_TOKEN_REQUEST_URL")
+    bearer = os.environ.get("ACTIONS_ID_TOKEN_REQUEST_TOKEN")
+    path = os.environ.get("ANTHROPIC_IDENTITY_TOKEN_FILE")
+    if not (url and bearer and path):
+        return
+    import urllib.parse
+    import urllib.request
+
+    req = urllib.request.Request(
+        url + "&audience=" + urllib.parse.quote("https://api.anthropic.com", safe=""),
+        headers={"Authorization": f"Bearer {bearer}"},
+    )
+    with urllib.request.urlopen(req, timeout=30) as r:
+        Path(path).write_text(json.loads(r.read())["value"])
+
+
 def ask_model(date, items, threads, editions, feedback=None):
     import anthropic
 
@@ -97,6 +114,7 @@ def ask_model(date, items, threads, editions, feedback=None):
     if feedback:
         messages[0]["content"] += "\n\nYour previous submission was rejected. Fix exactly these problems:\n- " + "\n- ".join(feedback)
     for attempt in range(4):
+        refresh_identity_token()
         try:
             with anthropic.Anthropic().messages.stream(
                 model=MODEL, max_tokens=64000, system=system, messages=messages,
