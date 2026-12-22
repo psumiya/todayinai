@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-21",
+  "dek": "OpenAI opens a gated access program and shows a new model doing physics, Anthropic's Opus 5.6 arrives to mixed first impressions, and a cyber-specific model gets its own channel.",
+  "brief": [
+    "OpenAI had the busiest day. It introduced Voyager, a program that gives companies and researchers access to what it calls the next major leaps in capability. It published two preprint-backed physics results that it says GPT-Ada helped produce. It also launched GPT-6.2 Cyber, a model for vulnerability research and reverse engineering, behind early access in Daybreak Red. Together these point to capability reaching users through selected channels rather than general release.",
+    "Anthropic's announcements page now lists Claude Opus 5.6 and Sonnet 5.6, and Matthew Berman's reviews call Opus 5.6 confusing to use. The same pages carry Anthropic's report on its 14-day waiting period for capabilities research and its proposed principles for embedding independent evaluators, both aimed at governing how fast AI development moves. An AI Weekly issue also reports that four states have sued five US AI labs to halt new frontier models until they are shown to be safe."
+  ],
+  "top_stories": [
+    {
+      "lead": true,
+      "threads": [
+        "AI-driven science results",
+        "Vertical platform plays (labs)"
+      ],
+      "layer": "Applications & Policy",
+      "title": "OpenAI opens Voyager and shows GPT-Ada on physics and games",
+      "summary": "OpenAI says Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems. Separately, OpenAI says two preprints describe physicists using GPT-Ada to model an accelerating universe and move closer to simulating the Standard Model in real time. It also says it used GPT-Ada to build two games in two weeks, adapting CRITTERZ with filmmakers and building Bite Size Town from scratch.",
+      "why": "Voyager's wording suggests the strongest capabilities will reach selected users before the general public, and the physics and game posts read as showcases for what those users might do.",
+      "links": [
+        {
+          "label": "OpenAI: Voyager",
+          "url": "https://openai.com/index/voyager"
+        },
+        {
+          "label": "OpenAI: GPT-Ada physics",
+          "url": "https://openai.com/index/gpt-ada-physics"
+        },
+        {
+          "label": "OpenAI: game development",
+          "url": "https://openai.com/index/next-generation-game-development"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "Vertical platform plays (labs)",
+        "AI misuse: autonomous attack chains"
+      ],
+      "layer": "Platforms & Tools",
+      "title": "GPT-6.2 Cyber gets its own channel in Daybreak",
+      "summary": "OpenAI describes GPT-6.2 Cyber as its newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red. The post also covers cyber-critical models in Daybreak.",
+      "why": "A named model with a named access tier is the clearest packaged vertical product so far, and it pairs offensive-grade skills with gated distribution.",
+      "links": [
+        {
+          "label": "OpenAI: GPT-6.2 Cyber",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "Lab supremacy race"
+      ],
+      "layer": "Models & Research",
+      "title": "Claude Opus 5.6 and Sonnet 5.6 arrive, and early reviews are mixed",
+      "summary": "Anthropic's announcements page lists Claude Opus 5.6 for complex coding, knowledge work and interactive artifacts, and Claude Sonnet 5.6 for everyday reports, reviews and bug fixes. Matthew Berman says Opus 5.6 built a 3-on-3 arena game in three prompts but that he kept double-checking its answers while using it on his video-editor project.",
+      "why": "The evidence so far is one reviewer's anecdotes and a vendor description, so this moves no lab ranking yet.",
+      "links": [
+        {
+          "label": "Anthropic announcements",
+          "url": "https://www.anthropic.com/news/announcements"
+        },
+        {
+          "label": "Matthew Berman",
+          "url": "https://www.youtube.com/watch?v=8uLH3ik23T0"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "Recursive self-improvement claims",
+        "Coordinated frontier pacing",
+        "Agent misalignment goes public"
+      ],
+      "layer": "Applications & Policy",
+      "title": "Anthropic reports results from holding a model back from capabilities research",
+      "summary": "Anthropic says it completed its first 14-day waiting period, during which a new frontier model could be used for safety work but not capabilities research. Its preliminary results say 0.3% of the new model's usage went to the paused types of capabilities research, against roughly 12% for the previous frontier model in its first 14 days. Anthropic also lists two updates to its August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+      "why": "This is a lab enforcing its own pacing rule on itself and measuring it, which is real progress on self-improvement limits but still a single company's policy rather than a shared one.",
+      "links": [
+        {
+          "label": "Anthropic: speed limit pilot",
+          "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+        },
+        {
+          "label": "Anthropic announcements",
+          "url": "https://www.anthropic.com/news/announcements"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "Government gating of frontier models"
+      ],
+      "layer": "Applications & Policy",
+      "title": "AI Weekly reports four states have sued five labs over new frontier models",
+      "summary": "AI Weekly's issue says four states sued five US AI labs to stop new frontier models until they are proven safe. The same issue says Google's new cyber model found more than 100 zero-days in two days, and that agents now produce 76% of AI output at OpenAI's business customers, per OpenAI's Enterprise Signals report.",
+      "why": "If the suit holds, it would be the first outside gate on release timing, though the summary carries no detail on the claims or the courts involved.",
+      "links": [
+        {
+          "label": "AI Weekly issue 549",
+          "url": "https://aiweekly.co/issues/openais-agents-want-in-apple-amazon-and-chase-are-shutting"
+        }
+      ]
+    }
+  ],
+  "blogs": [
+    {
+      "body": "<strong>OpenAI</strong> — “Hebbia gets the right answer in 40% fewer steps with GPT-6.3”: OpenAI says Hebbia uses GPT-6.3 Astra to help deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "links": [
+        {
+          "label": "OpenAI: Hebbia",
+          "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+        }
+      ]
+    },
+    {
+      "body": "<strong>BAIR</strong> — “Learning Continually from Inference Compute”: proposes population serving, in which users are served Gaussian perturbations of a common model, each is scored on its own traffic, and the perturbations are periodically merged so the model keeps learning from inference compute alone.",
+      "links": [
+        {
+          "label": "BAIR",
+          "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/"
+        }
+      ]
+    },
+    {
+      "body": "<strong>BAIR</strong> — “Hardening Neural Networks for Space”: introduces Projection Healing, a runtime defense that detects bit-flip damage from high-energy particles and repairs weights and activations at inference without extra copies, giving roughly a 2x increase in survivability on commodity hardware.",
+      "links": [
+        {
+          "label": "BAIR",
+          "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/"
+        }
+      ]
+    },
+    {
+      "body": "<strong>Hugging Face (Liquid AI)</strong> — “Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters”: the title claims drafter-based speedups of up to 4.5x for LFM3 on laptops and phones.",
+      "links": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+        }
+      ]
+    },
+    {
+      "body": "<strong>Anthropic</strong> — “Policy” and “Partnerships” pages: Anthropic lists seven principles for laws that would embed independent evaluators inside frontier labs, covering access, independence, public reporting and government action, and says it is partnering with Accenture on independent evaluation, with both expecting to invest at least $1 billion over five years.",
+      "links": [
+        {
+          "label": "Anthropic policy",
+          "url": "https://www.anthropic.com/news/policy"
+        },
+        {
+          "label": "Anthropic partnerships",
+          "url": "https://www.anthropic.com/news/partnerships"
+        }
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "channel": "Matthew Berman",
+      "title": "Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used",
+      "when": "2026-12-21",
+      "url": "https://www.youtube.com/watch?v=8uLH3ik23T0",
+      "summary": "Berman says Opus 5.6 built a 3-on-3 basketball game in three prompts, then had to be double-checked while working on his AI video editor. He covers why Claude keeps asking permission, how it gets sidetracked, a comparison with Astra and Neon, pricing and fast mode, and a benchmark breakdown.",
+      "links": []
+    },
+    {
+      "channel": "bycloud",
+      "title": "JEPA Might Become The King of Multi-Modal AI",
+      "when": "2026-12-22",
+      "url": "https://www.youtube.com/watch?v=hF5G697recQ",
+      "summary": "bycloud covers Yann LeCun's new research, which he says shows JEPA learning better cross-modal representations with 600x fewer parameters and 42x fewer training samples in separate comparisons.",
+      "links": []
+    }
+  ],
+  "papers": [],
+  "threads": [
+    {
+      "name": "Coordinated frontier pacing",
+      "update": "Still no shared rule. Anthropic's waiting-period results are a pacing mechanism, but a unilateral one, and OpenAI's Voyager points toward staged access rather than a joint timetable."
+    },
+    {
+      "name": "Vertical platform plays (labs)",
+      "update": "The thread firms up: GPT-6.2 Cyber, with early access through Daybreak Red, is a named cyber model with its own channel, and Hebbia's GPT-6.3 Astra story shows a finance customer building on the general model."
+    },
+    {
+      "name": "Lab supremacy race",
+      "update": "Claude Opus 5.6 and Sonnet 5.6 appear on Anthropic's page, but Berman's review calls Opus 5.6 confusing rather than clearly better, so nothing is ranked."
+    },
+    {
+      "name": "Agent misalignment goes public",
+      "update": "No new incident. Anthropic lists updated risk-report sections on misalignment, and Berman's complaints about Opus 5.6 getting sidetracked are anecdotes, not findings."
+    },
+    {
+      "name": "AI misuse: autonomous attack chains",
+      "update": "No new attacker incident. GPT-6.2 Cyber and AI Weekly's note of a Google cyber model finding more than 100 zero-days add to the capability side."
+    },
+    {
+      "name": "OpenAI monetization",
+      "update": "Voyager is a program with selected access and no price in OpenAI's description. AI Weekly's citation of OpenAI's report that agentic products make up 76% of enterprise output tokens shows where usage is heading."
+    },
+    {
+      "name": "Efficiency race",
+      "update": "Population serving reuses inference compute for learning, a Liquid AI post claims up to 4.5x faster LFM3 with DFlash2 drafters, and bycloud's JEPA video cites 600x fewer parameters in one comparison."
+    },
+    {
+      "name": "Agentic reliability",
+      "update": "Hebbia reports a right answer in 40% fewer steps with GPT-6.3 Astra, while Berman says he had to keep checking Opus 5.6's work; neither is a controlled test."
+    },
+    {
+      "name": "Provenance & synthetic media",
+      "update": "Nothing new on detection or watermarking."
+    },
+    {
+      "name": "Institutional defenses against AI slop",
+      "update": "Nothing new; the Riemann claim has no further word."
+    },
+    {
+      "name": "Weight-space programming",
+      "update": "Population serving perturbs and merges a served model's weights using traffic feedback, a neighboring use of weight-space operations, though not framed as weight programming."
+    },
+    {
+      "name": "Decision models",
+      "update": "Nothing new; the use-and-audit line stands."
+    },
+    {
+      "name": "AI-driven science results",
+      "update": "OpenAI's GPT-Ada physics post says two preprints describe progress on an accelerating-universe model and real-time Standard Model simulation, and Anthropic lists an open catalog of candidate biology discoveries with up to $100 million in grants. Neither touches the Riemann claim."
+    },
+    {
+      "name": "Recursive self-improvement claims",
+      "update": "Anthropic's pilot results, with 0.3% of the new model's usage going to paused research against roughly 12% for its predecessor, give the first measured outcome of a limit on the loop. No lab claims a closed loop."
+    },
+    {
+      "name": "Post-quantum cryptography",
+      "update": "Anthropic's page lists a joint statement with OpenAI on recent advances in cryptography, including weaknesses its researchers found separately, but the excerpt gives no findings or migration guidance."
+    },
+    {
+      "name": "Government gating of frontier models",
+      "update": "AI Weekly reports four states suing five US labs to stop new frontier models until proven safe, the first outside gate on release timing in this thread, with no detail on the claims yet."
+    },
+    {
+      "name": "AI risk insurance",
+      "update": "Nothing priced today."
+    },
+    {
+      "name": "Embedded third-party evaluation",
+      "update": "The line broadens: Anthropic's page says it is giving METR employee-like access and is in early talks with Hugging Face, it names Accenture with a joint $1 billion-plus investment expectation, and it lists seven principles for laws that would embed evaluators."
+    }
+  ]
+}

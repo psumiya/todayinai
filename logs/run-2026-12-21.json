@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-21",
+  "model": "claude-sonnet-5-5",
+  "gaps": [
+    "AI Explained: HTTPError: HTTP Error 503: Service Unavailable"
+  ],
+  "attempts": [
+    []
+  ],
+  "usage": [
+    {
+      "request_id": "req_011CiG9xT5haLh9vdKNfCPXP",
+      "input_tokens": 22110,
+      "output_tokens": 8717,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0
+    }
+  ],
+  "item_counts": {
+    "blog": 25,
+    "video": 5,
+    "paper": 0
+  },
+  "outcome": "published"
+}
