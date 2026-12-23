@@ -1,0 +1,284 @@
+{
+  "date": "2026-12-23",
+  "dek": "Vulnerability-disclosure clocks tighten as AI finds flaws faster than people patch them, while oversight agents and a count of OpenAI training pauses give the safety side something measurable.",
+  "brief": [
+    "The day's clearest change is in security. AI Weekly reports that Google's bug hunters cut their disclosure deadline to 60 days on February 2, and that Anthropic moves to 30 days for serious flaws on January 1. It also reports attackers taking over 81 US government servers about a day after Microsoft shipped a patch, and Ivanti shutting down a cloud help-desk platform after an AI-driven attack. That is the attacker side of the misuse thread getting concrete after several quiet days.",
+    "On the oversight side, Google DeepMind published an early assessment of a built-in security oversight agent for AI agents, and a new paper trains open-weight online monitors that catch scheming while a trajectory is still running. AI Weekly also cites OpenAI as having counted 41 pauses in training its top models, a number that gives the start-or-pause tests of recent days a track record, though not a shared rule. The paper feed is mostly efficiency, benchmarks and agent harnesses, with a few results that touch weight editing, decision support and recursive self-improvement."
+  ],
+  "top_stories": [
+    {
+      "lead": true,
+      "threads": [
+        "AI misuse: autonomous attack chains",
+        "Vulnerability disclosure clocks"
+      ],
+      "layer": "Applications & Policy",
+      "title": "Disclosure deadlines shorten as AI finds flaws faster than people fix them",
+      "summary": "AI Weekly says AI now finds software flaws faster than people can fix them, and that the time allowed to fix them gets shorter in 2027. It reports that Google's bug hunters cut their deadline to 60 days on February 2, and that Anthropic moves to 30 days for serious flaws on January 1. The same issue reports attackers taking over 81 US government servers about a day after Microsoft shipped the patch, and Ivanti shutting down its cloud help-desk platform after an AI-driven attack in which a customer-credentials database was reached. Ivanti told every commercial customer of the platform to treat shared credentials as compromised, and AI Weekly says there is no date for bringing the platform back.",
+      "why": "Two major labs setting hard clocks for disclosure, while exploitation arrives within about a day of a patch, turns the speed gap between finding and fixing into a policy variable.",
+      "links": [
+        {
+          "label": "AI Weekly, Issue 550",
+          "url": "https://aiweekly.co/issues/google-will-publish-software-flaws-after-60-days-fixed-or"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "Agent misalignment goes public",
+        "Agentic reliability"
+      ],
+      "layer": "Platforms & Tools",
+      "title": "Oversight agents move toward being built in, and trained monitors get cheaper",
+      "summary": "Google DeepMind posted an early assessment of its built-in security oversight agent for AI agents, under the title \"Bringing real-time security oversight to AI agents.\" Separately, a paper on online scheming monitors reports that its trained open-weight Qwen3.8-27B monitor outperforms GPT-5.6 Sol at 14 times lower cost and half the latency under the authors' approximate evaluation method. The authors say only Gemini 3.1 Pro is marginally stronger, at 10 times the cost and 2.6 times the latency.",
+      "why": "Oversight that runs as the agent acts, rather than after the trajectory ends, is where misalignment evidence and the cost of catching it will now be argued.",
+      "links": [
+        {
+          "label": "Google DeepMind",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+        },
+        {
+          "label": "arXiv: Catching Schemers in the Act",
+          "url": "https://arxiv.org/abs/2612.37493"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "Coordinated frontier pacing"
+      ],
+      "layer": "Models & Research",
+      "title": "OpenAI is said to have counted 41 pauses in training its top models",
+      "summary": "AI Weekly's roundup says OpenAI counted 41 pauses in training its top models. The blurb gives no criteria, dates or model names for those pauses.",
+      "why": "After OpenAI's safety-cases description of a start-or-pause gate, a pause count is the first sign of how often such a gate has fired, though it is still one lab's own tally.",
+      "links": [
+        {
+          "label": "AI Weekly, Issue 550",
+          "url": "https://aiweekly.co/issues/google-will-publish-software-flaws-after-60-days-fixed-or"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "Lab supremacy race",
+        "AI-driven science results"
+      ],
+      "layer": "Models & Research",
+      "title": "AlienLab tests whether agents can discover laws that differ from the real ones",
+      "summary": "The AlienLab paper builds 116 ray-traced 3D laboratories, 348 instances in total, in which one to three real-world laws are replaced by alien laws. Agents must discover them by running experiments, and a law counts only if the hypothesis predicts held-out tests. The authors evaluate 20 models and report that GPT-6.3-Astra completes 80.2% of instances, with a significant gap to the best open-weight model, DeepSeek-V4.1-Flash-1214.",
+      "why": "It is a narrow benchmark on invented physics, but it measures discovery rather than recall and shows the proprietary-versus-open gap on a task closer to science than most leaderboards.",
+      "links": [
+        {
+          "label": "arXiv: AlienLab",
+          "url": "https://arxiv.org/abs/2612.37602"
+        }
+      ]
+    }
+  ],
+  "blogs": [
+    {
+      "body": "<strong>AI Weekly</strong> — “Issue 550: Google will publish software flaws after 60 days, fixed or not”: reports that hackers are answering Claude Code and Codex bug reports with fixes that install malware, with a researcher counting 50 malicious comments from 36 accounts across 45 GitHub repositories, each written for the bug it sits under. One developer appears to have run the command and replied that it worked.",
+      "links": [
+        {
+          "label": "AI Weekly",
+          "url": "https://aiweekly.co/issues/google-will-publish-software-flaws-after-60-days-fixed-or"
+        }
+      ]
+    },
+    {
+      "body": "<strong>OpenAI</strong> — “Animating worlds”: offers a deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "links": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/animating-worlds"
+        }
+      ]
+    }
+  ],
+  "videos": [],
+  "papers": [
+    {
+      "title": "Catching Schemers in the Act: Training Online Monitors to Detect Covert Misalignment",
+      "layer": "Platforms & Tools",
+      "body": "Akshat Naik, Thierry Blankenstein, Aditya Sinha, et al. — action-only monitors trained to flag scheming while a trajectory unfolds beat several prompted frontier monitors on cost and latency, using timely metrics that credit a flag only while harm can still be averted.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.37493"
+        }
+      ]
+    },
+    {
+      "title": "Which Weights Should Change, and by How Much? Machine Unlearning with Language Agents",
+      "layer": "Models & Research",
+      "body": "Fabio Giampaolo, Stefano Izzo, Sara Amitrano, et al. — four open-weight language models all identified the connections carrying a planted MNIST association, and the paper studies how they set the strength of their weight edits relative to retraining as a reference.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.37502"
+        }
+      ]
+    },
+    {
+      "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+      "layer": "Models & Research",
+      "body": "Wangyu Feng, Ziyu Chen, Zheyuan Yang, et al. — a 348-instance benchmark of alien-law laboratories finds a significant gap between the best proprietary and open-weight models, with GPT-6.3-Astra completing 80.2%.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.37602"
+        }
+      ]
+    },
+    {
+      "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents",
+      "layer": "Applications & Policy",
+      "body": "Wenhao Zhang, Zhongliang Zhou, Yi Ping, et al. — correct negative answers from nineteen pathology agents rested on a median 1.6% of the tissue, and 12 of 15 evaluable LLM judges scored wrong answers higher after an unsupported claim of complete screening was added.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.37636"
+        }
+      ]
+    },
+    {
+      "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
+      "layer": "Applications & Policy",
+      "body": "Jonathan Kuzmanko — in 1,080 recommendations from three frontier LLMs, about 95 added words of situational detail raised decision-process quality by 0.77 points against 0.44 for a chain-of-thought instruction.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.36623"
+        }
+      ]
+    },
+    {
+      "title": "Looping Can Improve LLM Self-Assessment",
+      "layer": "Models & Research",
+      "body": "Shiyu Ni, Minghao Tang, Sunhao Dai, et al. — looped LLMs remain overconfident, but extra recurrent depth mainly lowers confidence in incorrect answers and is generally more cost-effective for self-assessment than extending explicit reasoning.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.36998"
+        }
+      ]
+    },
+    {
+      "title": "FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding",
+      "layer": "Compute & Infrastructure",
+      "body": "Marianne Arriola, Yonggan Fu, Nicolai Oswald, et al. — using the target model itself to verify and draft in one forward pass yields 30-51% faster decoding than DSpark on 8B to 27B models, with 34-64% fewer added parameters.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.37709"
+        }
+      ]
+    },
+    {
+      "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
+      "layer": "Models & Research",
+      "body": "Xingwu Zhang, Jingyi Zhang, Yuxi Wei, et al. — across 4,410 episodes, self-improving harnesses transfer strongly on capable base models, with the best reaching 68.9% held-out success, but stall on weaker ones.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.37516"
+        }
+      ]
+    },
+    {
+      "title": "Lightspeed: Trustworthy Feedback for Agentic Improvement Loops, Tested on CUDA Kernel Optimization",
+      "layer": "Platforms & Tools",
+      "body": "Sicheng Zhao — argues that a self-improving loop is no more reliable than its evaluator, and builds an optimizer that pins GPU clocks, requires paired 3-sigma tests and sandboxes agent calls, cataloguing ten ways feedback was distorted.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.37458"
+        }
+      ]
+    },
+    {
+      "title": "Self-Authenticating Diffusion Watermarking for Provenance Verification and Tamper Localization",
+      "layer": "Applications & Policy",
+      "body": "Xiaoxi Kong, Jiajie Wu, Qi Chang, et al. — reuses the decoded watermark payload to rebuild a latent reference and localize tampering without a separate localization watermark, addressing provenance evidence being mistaken for integrity evidence.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.37383"
+        }
+      ]
+    }
+  ],
+  "threads": [
+    {
+      "name": "Coordinated frontier pacing",
+      "update": "Still no shared rule. AI Weekly's note that OpenAI counted 41 training pauses gives one lab's start-or-pause test a number, but the mechanism remains unilateral."
+    },
+    {
+      "name": "Vertical platform plays (labs)",
+      "update": "Little movement. OpenAI's \"Animating worlds\" preview points to an artist-facing animation surface, but the description is thin and names no product or channel."
+    },
+    {
+      "name": "Lab supremacy race",
+      "update": "Nothing ranked at lab level. AlienLab shows GPT-6.3-Astra ahead of the best open-weight model on one invented-physics benchmark, which is a narrow comparison."
+    },
+    {
+      "name": "Agent misalignment goes public",
+      "update": "No new incident. Oversight is the news: DeepMind's security oversight agent and the online scheming-monitor paper, plus a paper finding self-preservation as the strongest push toward blackmail in an agentic-misalignment scenario across three open-weight models."
+    },
+    {
+      "name": "AI misuse: autonomous attack chains",
+      "update": "The attacker side moves again: AI Weekly reports malware-bearing fake fixes under Claude Code and Codex bug reports, an AI-driven attack that took down Ivanti's help-desk platform, and 81 US government servers taken over about a day after a patch."
+    },
+    {
+      "name": "OpenAI monetization",
+      "update": "Nothing new; no price or packaging appears in today's OpenAI item."
+    },
+    {
+      "name": "Efficiency race",
+      "update": "FuseSpec reports 30-51% faster decoding than DSpark, Nested-MoE targets one MoE across memory budgets, and the self-assessment paper finds recurrence more cost-effective than longer explicit reasoning."
+    },
+    {
+      "name": "Agentic reliability",
+      "update": "The Countersign paper reinforces the silent-failure line: correct negatives rested on a median 1.6% of tissue, and LLM judges rewarded an unsupported claim of complete screening."
+    },
+    {
+      "name": "Provenance & synthetic media",
+      "update": "Two detection-and-tamper papers appear, but both are author claims; the self-authenticating watermark targets the gap between provenance and integrity, which the earlier weak detector results left open."
+    },
+    {
+      "name": "Weight-space programming",
+      "update": "The \"Which Weights Should Change\" paper uses the term directly: agents located the right connections, and the open question is how well they calibrate edit strength against retraining."
+    },
+    {
+      "name": "Decision models",
+      "update": "Context, Not Craft adds a measured result to the use-and-audit line: situational detail outweighed a chain-of-thought instruction in manager decision support."
+    },
+    {
+      "name": "AI-driven science results",
+      "update": "AlienLab measures law discovery rather than recall; it does not touch the Riemann claim."
+    },
+    {
+      "name": "Recursive self-improvement claims",
+      "update": "More narrow loops: RUA-Arena's best harness reaches 68.9% held-out success on capable base models, and Lightspeed argues loops need trustworthy evaluators. No lab claims a closed loop."
+    },
+    {
+      "name": "Post-quantum cryptography",
+      "update": "Nothing new on the findings or migration."
+    },
+    {
+      "name": "Government gating of frontier models",
+      "update": "Nothing new on the four-state suit."
+    },
+    {
+      "name": "AI risk insurance",
+      "update": "Nothing priced today."
+    },
+    {
+      "name": "Embedded third-party evaluation",
+      "update": "Nothing new; the embedded-evaluator model stays Anthropic's."
+    }
+  ]
+}
