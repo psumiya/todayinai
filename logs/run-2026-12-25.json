@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-25",
+  "model": "claude-sonnet-5-5",
+  "gaps": [],
+  "attempts": [
+    []
+  ],
+  "usage": [
+    {
+      "request_id": "req_011CiP3ZqeCk3tcBheM6fvCE",
+      "input_tokens": 153541,
+      "output_tokens": 9539,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0
+    }
+  ],
+  "item_counts": {
+    "blog": 0,
+    "video": 3,
+    "paper": 270
+  },
+  "outcome": "published"
+}
