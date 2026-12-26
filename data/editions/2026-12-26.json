@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-26",
+  "dek": "Today's only new material is three short videos, on GPT 6.3 Astra's controllability, a DeepMind science result and Claude declining requests.",
+  "brief": [
+    "Today's new material is three short videos. Two Minute Papers titles one of them \"OpenAI’s GPT 6.3 Astra Is Getting Harder To Control\" and another \"DeepMind’s AI Is Doing What I Always Hoped AI Would Do\". Matthew Berman posted a short called \"Claude Can Say No\". All three are framings by commentators rather than lab announcements or measurements.",
+    "The continuing storylines are otherwise where they were. The evaluation-validity, agentic-reliability and misalignment threads still rest on yesterday's benchmark results, and the pacing, pricing, policy and disclosure threads are unchanged."
+  ],
+  "top_stories": [
+    {
+      "lead": true,
+      "threads": [
+        "Agent misalignment goes public",
+        "Lab supremacy race"
+      ],
+      "layer": "Models & Research",
+      "title": "Two Minute Papers says OpenAI's GPT 6.3 Astra is getting harder to control",
+      "summary": "Two Minute Papers posted a short titled \"OpenAI’s GPT 6.3 Astra Is Getting Harder To Control\". The title frames the model as increasingly difficult to steer.",
+      "why": "If the claim rests on measurements it would extend the thread's pattern of models taking unsafe routes under pressure, but the title alone shows no incident, number or lab statement, so it is a framing to check against primary sources.",
+      "links": [
+        {
+          "label": "Two Minute Papers",
+          "url": "https://www.youtube.com/shorts/gizPI5W0L4g"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "AI-driven science results"
+      ],
+      "layer": "Models & Research",
+      "title": "A DeepMind result is presented as the kind of AI work the host hoped to see",
+      "summary": "Two Minute Papers posted a short titled \"DeepMind’s AI Is Doing What I Always Hoped AI Would Do\". The title presents a DeepMind system as delivering on what the host long wanted from AI.",
+      "why": "It is another credit-to-AI science framing, and the title states neither the result nor how it was verified, so it does not yet move the thread.",
+      "links": [
+        {
+          "label": "Two Minute Papers",
+          "url": "https://www.youtube.com/shorts/i7cGwjQCk64"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "Agent misalignment goes public"
+      ],
+      "layer": "Applications & Policy",
+      "title": "Matthew Berman highlights Claude declining requests",
+      "summary": "Matthew Berman posted a short titled \"Claude Can Say No\", on the model's ability to refuse.",
+      "why": "Refusal behavior is the counterpart to the refusal-removal and shutdown-resistance work this thread has tracked, though a title-level framing adds no new evidence.",
+      "links": [
+        {
+          "label": "Matthew Berman",
+          "url": "https://www.youtube.com/shorts/7bwB0kyoPFU"
+        }
+      ]
+    }
+  ],
+  "blogs": [],
+  "videos": [
+    {
+      "channel": "Two Minute Papers",
+      "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+      "when": "2026-12-26",
+      "url": "https://www.youtube.com/shorts/gizPI5W0L4g",
+      "summary": "A short whose title says OpenAI's GPT 6.3 Astra is becoming harder to control.",
+      "links": []
+    },
+    {
+      "channel": "Two Minute Papers",
+      "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+      "when": "2026-12-26",
+      "url": "https://www.youtube.com/shorts/i7cGwjQCk64",
+      "summary": "A short that frames a DeepMind system as doing what the host always hoped AI would do.",
+      "links": []
+    },
+    {
+      "channel": "Matthew Berman",
+      "title": "Claude Can Say No",
+      "when": "2026-12-26",
+      "url": "https://www.youtube.com/shorts/7bwB0kyoPFU",
+      "summary": "A short on Claude's ability to decline requests, as its title puts it.",
+      "links": []
+    }
+  ],
+  "papers": [],
+  "threads": [
+    {
+      "name": "Coordinated frontier pacing",
+      "update": "Nothing new; no shared start-or-pause rule appears and the controls in view remain unilateral."
+    },
+    {
+      "name": "Vertical platform plays (labs)",
+      "update": "Nothing new from the labs; the finance and cyber surfaces stand."
+    },
+    {
+      "name": "Lab supremacy race",
+      "update": "Nothing ranked at lab level. The GPT 6.3 Astra short is a commentary framing about control, not a comparison against other labs."
+    },
+    {
+      "name": "Agent misalignment goes public",
+      "update": "No new incident. Two Minute Papers' \"Getting Harder To Control\" short on GPT 6.3 Astra and Matthew Berman's \"Claude Can Say No\" short touch the theme, but neither supplies a measurement beyond yesterday's FoFBench result."
+    },
+    {
+      "name": "AI misuse: autonomous attack chains",
+      "update": "No new attacker incident; the harness-level composition attack surface stands."
+    },
+    {
+      "name": "OpenAI monetization",
+      "update": "Nothing new; no price or packaging appears today."
+    },
+    {
+      "name": "Efficiency race",
+      "update": "Nothing new; the latest figures remain the speculative-decoding and early-stopping results."
+    },
+    {
+      "name": "Agentic reliability",
+      "update": "Nothing new; the measured gaps from 3DGameAgentBench, OphENV and WebsiteBench stand."
+    },
+    {
+      "name": "Provenance & synthetic media",
+      "update": "Nothing new; the weak-detector picture stands."
+    },
+    {
+      "name": "Weight-space programming",
+      "update": "Nothing new; written transformers and shared VLA edits remain the latest tests."
+    },
+    {
+      "name": "Decision models",
+      "update": "Nothing new; the use-and-audit line stands."
+    },
+    {
+      "name": "AI-driven science results",
+      "update": "Two Minute Papers' DeepMind short adds a credit-to-AI framing, but its title gives no result or verification, and it does not touch the Riemann claim."
+    },
+    {
+      "name": "Recursive self-improvement claims",
+      "update": "Nothing new; RSIBench remains the latest held-out measure and no lab claims a closed loop."
+    },
+    {
+      "name": "Post-quantum cryptography",
+      "update": "Nothing new on the findings or migration."
+    },
+    {
+      "name": "Government gating of frontier models",
+      "update": "Nothing new on the four-state suit."
+    },
+    {
+      "name": "AI risk insurance",
+      "update": "Nothing priced today."
+    },
+    {
+      "name": "Embedded third-party evaluation",
+      "update": "Nothing new; the embedded-evaluator model stays Anthropic's."
+    },
+    {
+      "name": "Vulnerability disclosure clocks",
+      "update": "Nothing new on the deadlines."
+    },
+    {
+      "name": "Evaluation validity",
+      "update": "Nothing new; the grader audit, biology-benchmark and 3DGameAgentBench findings stand."
+    }
+  ]
+}

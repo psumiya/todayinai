@@ -18,17 +18,17 @@
   "Lab supremacy race": {
     "started": "2026-09-16",
     "color": "#2aa8c7",
-    "last_update": "2026-12-25"
+    "last_update": "2026-12-26"
   },
   "Agent misalignment goes public": {
     "started": "2026-09-16",
     "color": "#e6aa22",
-    "last_update": "2026-12-25"
+    "last_update": "2026-12-26"
   },
   "AI misuse: autonomous attack chains": {
     "started": "2026-09-16",
     "color": "#e95375",
-    "last_update": "2026-12-25"
+    "last_update": "2026-12-26"
   },
   "Distillation warfare": {
     "started": "2026-09-20",
@@ -96,7 +96,7 @@
     "started": "2026-11-24",
     "color": "#c98a1b",
     "active": true,
-    "last_update": "2026-12-25"
+    "last_update": "2026-12-26"
   },
   "Recursive self-improvement claims": {
     "started": "2026-11-30",
@@ -120,7 +120,7 @@
     "started": "2026-12-15",
     "color": "#d14f8a",
     "active": true,
-    "last_update": "2026-12-25"
+    "last_update": "2026-12-26"
   },
   "Embedded third-party evaluation": {
     "started": "2026-12-16",
