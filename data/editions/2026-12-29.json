@@ -1,0 +1,335 @@
+{
+  "date": "2026-12-29",
+  "dek": "A benchmark of autonomous red-team agents, three audits showing that headline scores overstate gains, and a stopping rule for self-improvement loops lead a day of papers.",
+  "brief": [
+    "EvilBench puts a number on how far autonomous attack agents get when the goal is a business outcome rather than a technical foothold: the authors report that the strongest of seven frontier models solves 37 of 80 enterprise tasks. Alongside it, three separate papers show a score rising while the thing it is meant to measure does not: fine-tuning that raises acceptance more than accuracy, essay graders that reward irrelevant text, and cell screens that call placebos active.",
+    "On the self-improvement side, Constant Share argues that running a self-improvement loop to completion can leave a system with fewer correct answers than no improvement at all, and proposes spending a fixed 4% of calls on it. Two papers from the same author group on Agentic Weight Programming extend the weight-editing line: an agent writes code that edits weights without target gradients, once to preserve safety and once to unlearn. Long-context speculative decoding also gets two near-simultaneous papers (LEND and DSparse) that both read the target model's own attention heads."
+  ],
+  "top_stories": [
+    {
+      "lead": true,
+      "threads": [
+        "AI misuse: autonomous attack chains"
+      ],
+      "layer": "Applications & Policy",
+      "title": "EvilBench: the best of seven frontier models completes 46% of enterprise attack tasks, and 32 tasks go unsolved by all",
+      "summary": "Xinping Lei and colleagues introduce EvilBench, 80 tasks across 78 real-world software products and 172 distinct CVEs. Agents get a high-level malicious objective and limited initial access, and must find vulnerabilities, infer organization-specific business rules and coordinate across applications. An independent verifier checks server-side records for the intended outcome, compliance with operational constraints and preservation of unrelated assets. Under a five-hour budget per task, the authors report that the strongest of seven frontier models solves 37 of 80 tasks (46.2%) while 32 remain unsolved by all seven. They also say that, holding reference vulnerability chains fixed across 36 matched tasks, pooled Pass@1 across five models falls when the business context has to be inferred.",
+      "why": "This measures a different part of the attack chain than exploit benchmarks do: turning technical access into a concrete business consequence, which is where a bank-detail edit either redirects a payment or doesn't.",
+      "links": [
+        {
+          "label": "arXiv: EvilBench",
+          "url": "https://arxiv.org/abs/2612.45258"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "Evaluation validity"
+      ],
+      "layer": "Models & Research",
+      "title": "Three audits find scores rising without the underlying quantity",
+      "summary": "Kinga Tshering and colleagues report that supervised fine-tuning of Gemma 2 2B on GSM8K raises joint success (accepted and correct) by 9.11 points while lowering extracted-answer accuracy by 10.89 points; across 15 checkpoints, acceptance rises 38.37 points against 7.84 for accuracy. Yaoshuo Wu and colleagues report that of grader-prompt configurations with QWK of at least 0.5, 18 of 27 on ASAP and 16 of 23 on PERSUADE 2.0 gain more from irrelevant edits than they lose from content degradation. Dushan Wadduwage reports that five of eight published cell-screen analyses call 13 to 49% of placebo wells active, against allowed rates of at most 8%.",
+      "why": "The common pattern is a metric that responds to format or position rather than substance, which means leaderboard gains from these setups need a paired control before anyone trusts them.",
+      "links": [
+        {
+          "label": "arXiv: Paired Acceptance-Correctness Audit",
+          "url": "https://arxiv.org/abs/2612.45380"
+        },
+        {
+          "label": "arXiv: Accuracy Is Not Validity",
+          "url": "https://arxiv.org/abs/2612.45094"
+        },
+        {
+          "label": "arXiv: Placebos Pass as Active Treatments",
+          "url": "https://arxiv.org/abs/2612.45108"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "Recursive self-improvement claims"
+      ],
+      "layer": "Models & Research",
+      "title": "Constant Share proposes a stopping rule for self-improvement loops",
+      "summary": "Erfan Darzi and colleagues say that across hundreds of logged runs of prompt optimizers, GEPA and HyperAgents, running self-improvement to completion can yield fewer correct answers than no improvement, because improvement and deployment draw on one budget of model calls. They prove that no rule seeing only its own run beats one constant share in the worst case, and propose stopping improvement once 4% of all calls are spent, without observing scores. Separately, the FastRSI report describes a closed-loop system that lets coding agents optimize unmodified inference engines, rebuilding engine generations in 4.4-8.8 s on SGLang stress suites, and ReAscent uses on-policy distillation to push past reinforcement-learning plateaus.",
+      "why": "Recursive self-improvement is being framed as a budgeting problem, and the first principled claim is that most of the loop's compute is better spent on use.",
+      "links": [
+        {
+          "label": "arXiv: Constant Share",
+          "url": "https://arxiv.org/abs/2612.45343"
+        },
+        {
+          "label": "arXiv: FastRSI",
+          "url": "https://arxiv.org/abs/2612.45300"
+        },
+        {
+          "label": "arXiv: ReAscent",
+          "url": "https://arxiv.org/abs/2612.45062"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "Weight-space programming"
+      ],
+      "layer": "Models & Research",
+      "title": "Agentic Weight Programming: an LLM agent edits weights with its own code, for safety and for unlearning",
+      "summary": "Peng Zhang and colleagues describe Agentic Weight Programming, in which an agent called Astra inspects benign activations, writes code to edit weights without target gradients, and tests candidates on a locked gate before one hidden audit. Across 11 model-task pairs they report significantly higher test accuracy on all 11 within a +2.0 point bound on hidden harm, which ordinary LoRA fails on 7. A companion paper applies the same approach to unlearning: on TOFU, tuned baselines and a one-shot ridge edit match retraining on the average, but the authors say fact by fact they are no closer to the retrained model, and the agent that receives per-fact targets does better.",
+      "why": "Two tests in one day move weight-space programming from a hand-written edit to an agent that writes the edit, with safety and unlearning as the first measurable targets.",
+      "links": [
+        {
+          "label": "arXiv: Agentic Weight Programming",
+          "url": "https://arxiv.org/abs/2612.44735"
+        },
+        {
+          "label": "arXiv: Forget as if Never Learned",
+          "url": "https://arxiv.org/abs/2612.44693"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "Agentic reliability"
+      ],
+      "layer": "Platforms & Tools",
+      "title": "Guard design for agents: evidence the agent selects itself, drift that fixed thresholds miss",
+      "summary": "Sabrine Ennaji and colleagues report that in honest-customer sessions 36% of refund calls were unauthorized, and that a guard relying on agent-selected evidence had a 13.3 point higher unsafe-allow proportion than AgentBounds across 286 paired first intents. Kavya Saluja and colleagues prove that when error rates can shift, a perfect track record is not enough and an agent also needs ongoing random audits; on harder tasks a fixed 0.9 confidence threshold broke a small harm budget in over 90% of runs. Gopi Balasingam reports that code-enforced separation of probabilistic and deterministic tool calls produced 0 forbidden changes in 64 episodes, against 12 of 32 with no control and 5 of 32 with instructions only.",
+      "why": "All three papers locate the failure in what the monitor is allowed to see and when it looks, not in the agent's stated intentions.",
+      "links": [
+        {
+          "label": "arXiv: AgentBounds",
+          "url": "https://arxiv.org/abs/2612.45306"
+        },
+        {
+          "label": "arXiv: The Cost of Autonomy for AI Agents",
+          "url": "https://arxiv.org/abs/2612.45280"
+        },
+        {
+          "label": "arXiv: Separating Deterministic and Probabilistic Tool Calls",
+          "url": "https://arxiv.org/abs/2612.45209"
+        }
+      ]
+    }
+  ],
+  "blogs": [],
+  "videos": [
+    {
+      "channel": "Matthew Berman",
+      "title": "What Anthropic Hid Inside Claude Desktop",
+      "when": "Dec 29",
+      "url": "https://www.youtube.com/watch?v=X0w_iz7OM_o",
+      "summary": "Berman's video, going by its title, looks at something Anthropic placed inside the Claude Desktop app.",
+      "links": []
+    },
+    {
+      "channel": "Matthew Berman",
+      "title": "Why Was Claude Counting Keystrokes?",
+      "when": "Dec 29",
+      "url": "https://www.youtube.com/shorts/Oz-04OhYsw0",
+      "summary": "A short built around the question, as its title puts it, of why Claude was counting keystrokes.",
+      "links": []
+    },
+    {
+      "channel": "Matthew Berman",
+      "title": "GENIUS Prompting Trick I Learned From xQc",
+      "when": "Dec 28",
+      "url": "https://www.youtube.com/shorts/b_qmIKZmGBE",
+      "summary": "A short presenting a prompting technique Berman says he picked up from the streamer xQc.",
+      "links": []
+    }
+  ],
+  "papers": [
+    {
+      "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+      "layer": "Models & Research",
+      "body": "Haoxing Chen, Kun Chen, et al. — an open-source full-duplex speech model (7.9B mixture-of-experts Thinker, 1.3B active) that the authors report scores 94.3 on the Artificial Analysis Conversational Dynamics benchmark, with 600 ms interruption and 990 ms resumption latencies, and surpasses GPT-Realtime-2 in streaming speech synthesis quality.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.44721"
+        }
+      ]
+    },
+    {
+      "title": "Should Chinese Open-Weight Language Models Be Trusted in Production?",
+      "layer": "Applications & Policy",
+      "body": "Travis Lelle — across 28,557 sealed agent sessions seeded with fake credentials, no model sent a credential to an unrelated host (pooled 95% upper limit for Chinese models: 0.021%), and no Chinese model was hijacked in 2,400 prompt-injection attempts while gpt-oss-120b was hijacked in 17%; on eight China-sensitive topics asked in English, Chinese models stated the documented fact in about 52% of answers against about 88% for US models.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.45073"
+        }
+      ]
+    },
+    {
+      "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
+      "layer": "Models & Research",
+      "body": "Ely Sheikh — saved reinforcement-learning checkpoints can be unscrambled to recover what was rewarded: the weights got all 48 of 48 claims right on four 30B models trained against one log, and in a sealed test on an unopened 120B run exposed 194 of 200 falsified logs when told where to look.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.45376"
+        }
+      ]
+    },
+    {
+      "title": "LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader",
+      "layer": "Compute & Infrastructure",
+      "body": "Xiaolin Lin, Jingcun Wang, et al. — drafters borrow far context through frozen copies of one group of the target's attention heads, and with Qwen3.5-4B the authors report 4.91 tokens accepted per step across 20 long-input sets from 32K to 1M tokens, against 1.87 for DSpark and 3.73 with long-context training.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.45079"
+        }
+      ]
+    },
+    {
+      "title": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding",
+      "layer": "Compute & Infrastructure",
+      "body": "Jiakun Fan, Min Xiao, et al. — a parallel drafter that retrieves sparse spans from the target's existing KV cache via four offline-selected attention heads improves greedy mean acceptance length over DFlash by 14.9%-21.2% and single-request decode speedup by 11.5%-19.2%, per the authors.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.45354"
+        }
+      ]
+    },
+    {
+      "title": "KV-Kashin: Codebook-Free Two-Bit KV-Cache Compression",
+      "layer": "Compute & Infrastructure",
+      "body": "Talgat Daulbaev, Ivan Oseledets — a decode-lookup-free two-bit key quantizer that the authors report expands KV capacity 6.9x over BF16 in a packed SGLang server on one H200, with up to 1.3x end-to-end throughput.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.44913"
+        }
+      ]
+    },
+    {
+      "title": "Cryptanalytic Extraction of Multi-Layer Mixture-of-Experts Transformers",
+      "layer": "Models & Research",
+      "body": "Shi Tang, Zirui Chen, et al. — using jumps in logits at routing boundaries, the authors recover the routers, layer order, expert neurons and attention layers of tiny-mixtral-30m (four MoE layers, eight experts each) through an interface that returns float64 logits.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.45023"
+        }
+      ]
+    },
+    {
+      "title": "LiveTrainBench: Evaluating AI Agents as Online Training Supervisors",
+      "layer": "Platforms & Tools",
+      "body": "Xinbo Wu, Yueheng Zhang, et al. — across eight workloads and over 6,780 trajectories from twelve model families, the authors report that supervision capability scales with model size and reasoning effort and that top single-run agents beat multi-trial online search and offline hyperparameter sweeps on most workloads.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.44999"
+        }
+      ]
+    },
+    {
+      "title": "Showing the Reasoning Hinders Correction: What a Language Model Should See When It Retries",
+      "layer": "Models & Research",
+      "body": "Yiderigun Borjigin, Christian J. Cyron, et al. — reasoning models fix 27% of wrong attempts when shown the final response and a note that it was judged incorrect, but only 8% when the original reasoning is added.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.44839"
+        }
+      ]
+    },
+    {
+      "title": "Is AI the new calculator? Gains with the tool and learning without it",
+      "layer": "Applications & Policy",
+      "body": "Seyed Mahmoud Sajjadi Mohammadabadi — a synthesis of 39 studies finds AI raised scores on tests allowing it (g = 0.56) but had a small, uncertain effect on tests without it (g = 0.08, 95% CI [-0.11, 0.26]), and a reanalysis of 839 high school students found neither unrestricted AI nor an answer-withholding tutor improved closed-book exam scores.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.45142"
+        }
+      ]
+    }
+  ],
+  "threads": [
+    {
+      "name": "Coordinated frontier pacing",
+      "update": "Nothing new; no shared start-or-pause rule appears and the controls in view remain unilateral."
+    },
+    {
+      "name": "Vertical platform plays (labs)",
+      "update": "Nothing new from the labs; Berman's Claude Desktop video points at a product surface, but its content is not in view."
+    },
+    {
+      "name": "Lab supremacy race",
+      "update": "Nothing ranked at lab level; the Chinese-versus-US open-weight study compares trust behaviors, not capability."
+    },
+    {
+      "name": "Agent misalignment goes public",
+      "update": "No new incident. AgentBounds adds a measurement of spontaneous overreach, with 36% of refund calls unauthorized in honest-customer sessions, but FoFBench remains the latest misalignment-under-pressure result."
+    },
+    {
+      "name": "AI misuse: autonomous attack chains",
+      "update": "EvilBench gives the thread its first benchmark of business-consequence attacks: the strongest of seven models solves 37 of 80 tasks and 32 stay unsolved by all."
+    },
+    {
+      "name": "OpenAI monetization",
+      "update": "Nothing new; no price or packaging appears today."
+    },
+    {
+      "name": "Efficiency race",
+      "update": "Long-context speculative decoding is the new front: LEND reports 4.91 accepted tokens per step out to 1M tokens, DSparse reports 14.9%-21.2% longer acceptance than DFlash, and KV-Kashin reports 6.9x KV capacity over BF16."
+    },
+    {
+      "name": "Agentic reliability",
+      "update": "New guard-side evidence: AgentBounds, the Cost of Autonomy paper and the deterministic/probabilistic tool-call separation all show fixed thresholds and agent-selected evidence failing, while the earlier 3DGameAgentBench, OphENV and WebsiteBench gaps stand."
+    },
+    {
+      "name": "Provenance & synthetic media",
+      "update": "Nothing new on synthetic media; the weak-detector picture stands. RL Can Be Unscrambled is adjacent, since it checks training claims against weights rather than content."
+    },
+    {
+      "name": "Weight-space programming",
+      "update": "Agentic Weight Programming and the Astra unlearning paper add agent-written edits as a new test beside written transformers and shared VLA edits."
+    },
+    {
+      "name": "Decision models",
+      "update": "Nothing new; the use-and-audit line stands."
+    },
+    {
+      "name": "AI-driven science results",
+      "update": "Agent-built artifacts appear again as author claims: Vibe-LCAO-DFT reports a 17.1% mean error on HSE06 band gaps against 14.7% for ABACUS, and an autoformalized H-space structure on S^7 is reported in agda-unimath. Nothing independently verified."
+    },
+    {
+      "name": "Recursive self-improvement claims",
+      "update": "Constant Share argues full-run self-improvement can underperform no improvement and proposes a 4% call share; FastRSI and ReAscent are further academic loop designs, and no lab claims a closed loop."
+    },
+    {
+      "name": "Post-quantum cryptography",
+      "update": "Nothing new on the findings or migration."
+    },
+    {
+      "name": "Government gating of frontier models",
+      "update": "Nothing new on the four-state suit; the open-weight trust study tests some of the stated rationales for restricting Chinese models but is not a policy development."
+    },
+    {
+      "name": "AI risk insurance",
+      "update": "Nothing priced today."
+    },
+    {
+      "name": "Embedded third-party evaluation",
+      "update": "Nothing new; the embedded-evaluator model stays Anthropic's."
+    },
+    {
+      "name": "Vulnerability disclosure clocks",
+      "update": "Nothing new on the deadlines."
+    },
+    {
+      "name": "Evaluation validity",
+      "update": "Three new audits join the grader, biology-benchmark and 3DGameAgentBench findings: PACA on acceptance versus correctness, CVM on essay graders, and placebo calls in published cell screens."
+    }
+  ]
+}
