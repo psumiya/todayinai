@@ -1,0 +1,319 @@
+{
+  "date": "2027-01-01",
+  "dek": "Self-improving agents repair fewer faults as they search longer, and a calibrated audit finds serious grader flaws in 17% to 96% of tasks across 15 agent benchmarks.",
+  "brief": [
+    "The day's clearest result is a caution on self-improvement. Robust-RSI reports that giving agents more trials raises held-out model scores while lowering the share of injected training-pipeline faults they repair, and a companion gym finds agents with similar gains differ in how long they keep improving. On the measurement side, Verifier² audits 15 agent benchmarks that labs cite and finds upheld serious grading flaws in between 17% and 96% of tasks, depending on the benchmark.",
+    "Elsewhere, a tooling failure with real consequences: a paper reports that Ollama silently drops every system-prompt rule when one message overflows the context window. Agent-swarm science claims continue, now including an evolved physics simulator and a benchmark suggesting agents miss most discoveries beyond their assigned task. Looped-model work adds a speculative decoder and a test of whether length-penalized RL pushes reasoning into the loops."
+  ],
+  "top_stories": [
+    {
+      "lead": true,
+      "threads": [
+        "Recursive self-improvement claims",
+        "Agentic reliability"
+      ],
+      "layer": "Models & Research",
+      "title": "Self-improvement does not reliably lead to self-correction",
+      "summary": "The Robust-RSI paper builds 116 executable training environments across four post-training paradigms and hands agents existing pipelines that may contain faults. Across three agent systems, the authors report that on pipelines with ten injected faults, raising the trial budget from zero to ten lifts the mean held-out score by 14.9 points but lowers the repair rate from 89.5% to 75.3%. They say over half of the faults left unrepaired at submission had already been fixed in earlier trials and were lost later in the search. A separate Physical RSI Gym paper integrates seven physical self-improvement methods and reports that agents with similar improvement gains differ substantially in how well they sustain further progress.",
+      "why": "This is the first item in the thread to measure what a self-improvement loop throws away while it optimizes, which matters for any lab claim of a closed loop.",
+      "links": [
+        {
+          "label": "Robust-RSI (arXiv)",
+          "url": "https://arxiv.org/abs/2612.50976"
+        },
+        {
+          "label": "Physical RSI Gym (arXiv)",
+          "url": "https://arxiv.org/abs/2612.50975"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "Evaluation validity"
+      ],
+      "layer": "Models & Research",
+      "title": "Verifier²: serious grading flaws in 17% to 96% of tasks across 15 agent benchmarks",
+      "summary": "The Verifier² paper describes an audit agent that reads a task's statement, tests, reference solution and agent runs, with a second model upholding or rejecting each flaw it reports. The authors say it finds 70% of known flaws in their test split against 51% for the same model with a one-sentence prompt. Applied to 15 benchmarks cited in model releases, it reports upheld serious flaws in 17% to 96% of tasks, and says flipping the outcomes its judge considers misgraded would move average scores on eight leaderboards by -5.0 to +9.7 points. Two further papers bear on the same question: one derives a power limit for declaring a winner from two aggregate scores, and another proposes a generalization-surprise metric across 81 benchmarks.",
+      "why": "If the checker behind a leaderboard number is flawed in this many tasks, score gaps of a few points between models are weak evidence, and the paper's own re-grading results are reported as unconfirmed.",
+      "links": [
+        {
+          "label": "Verifier² (arXiv)",
+          "url": "https://arxiv.org/abs/2612.50941"
+        },
+        {
+          "label": "Power limits of two aggregate scores (arXiv)",
+          "url": "https://arxiv.org/abs/2612.50984"
+        },
+        {
+          "label": "Generalization surprise (arXiv)",
+          "url": "https://arxiv.org/abs/2612.51058"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "Agentic reliability"
+      ],
+      "layer": "Platforms & Tools",
+      "title": "Ollama silently drops system-prompt rules when an input overflows the context",
+      "summary": "A paper testing six local model programs reports that with default settings Ollama 0.40.26 silently removes every system-prompt rule when one message is too long, and that KoboldCpp 1.127.1 does the same, while llama.cpp, LM Studio, llama-cpp-python and vLLM return an error. Across eight chat models, the author says the cut raises the rate of broken rules from 45% to 93%, and that harmless requests are still answered correctly 96% of the time, so nothing looks wrong. The paper reports that one existing setting, or a wrapper that shortens the document instead of the rules, removes the loss.",
+      "why": "Safety rules that vanish without an error are a deployment hazard that no model-level alignment work can fix.",
+      "links": [
+        {
+          "label": "Cut without warning (arXiv)",
+          "url": "https://arxiv.org/abs/2612.50961"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "AI-driven science results",
+        "Recursive self-improvement claims"
+      ],
+      "layer": "Models & Research",
+      "title": "Agent swarms claim a better physics simulator, while a benchmark says agents miss most side discoveries",
+      "summary": "Zhang and Ba report that agent swarms rewrote a physics simulator's source code by minimizing next-frame prediction error on real robot videos, and that after nearly 10,000 agent hours it outperforms Cosmos 3 Super (64B) on a held-out set and beats MuJoCo and Newton on 16 of 20 published lab experiments. FlemingBench reports a mean ExDiscovery score of 14.0% across eight agents with task instructions alone, equivalent to an 86.0% miss rate on discoveries beyond the assigned task. The Agent-Driven Lab paper reports that six models did well on predefined workflows but struggled with feedback-guided exploration, and that none scored above zero on five long-horizon cross-device tasks.",
+      "why": "The pairing shows the current shape of agent science: strong on a well-specified optimization target, weak at open-ended exploration, with all results still authors' own.",
+      "links": [
+        {
+          "label": "Evolving physics simulators (arXiv)",
+          "url": "https://arxiv.org/abs/2612.51061"
+        },
+        {
+          "label": "FlemingBench (arXiv)",
+          "url": "https://arxiv.org/abs/2612.50532"
+        },
+        {
+          "label": "Agent-Driven Lab (arXiv)",
+          "url": "https://arxiv.org/abs/2612.50691"
+        }
+      ]
+    },
+    {
+      "lead": false,
+      "threads": [
+        "Looped language models",
+        "Efficiency race"
+      ],
+      "layer": "Models & Research",
+      "title": "Looped models get a speculative decoder and a test of where length-penalized RL pushes reasoning",
+      "summary": "LoopDive is a speculative decoder for looped transformers that the authors say keeps exact autoregressive sampling; on Huginn, they report geometric-mean speedup over autoregressive sampling rising from 7.32x for LoopMax to 8.80x. A separate study runs controlled GRPO on a variable-loop 26.4B MoE and reports that the three-loop variant uses 30 to 37% fewer tokens than a one-loop variant while holding 95.8% to 100% accuracy under a 320-token cap. The paper's title says the result is compression of scaffolding, not latent composition.",
+      "why": "Looped models are now getting both serving tricks and first tests of whether extra loops really absorb reasoning, which is what decides if they belong in the efficiency race.",
+      "links": [
+        {
+          "label": "LoopDive (arXiv)",
+          "url": "https://arxiv.org/abs/2612.50820"
+        },
+        {
+          "label": "Scaffolding Compression (arXiv)",
+          "url": "https://arxiv.org/abs/2612.51096"
+        }
+      ]
+    }
+  ],
+  "blogs": [],
+  "videos": [
+    {
+      "channel": "bycloud",
+      "title": "The Full Evolution of Mixture of Experts in LLMs",
+      "when": "2027-01-01",
+      "url": "https://www.youtube.com/watch?v=f11ekDROxVQ",
+      "summary": "bycloud says the video breaks down how Mixture of Experts works and how it evolved from DeepSeekMoE, LatentMoE and Grouped MoE, pushing LLM scaling without a proportional rise in computation.",
+      "links": []
+    },
+    {
+      "channel": "Matthew Berman",
+      "title": "How DeepSeek Ran Nearly Twice as Fast on the Same GPUs",
+      "when": "2027-01-01",
+      "url": "https://www.youtube.com/shorts/8g6MZkwrD6c",
+      "summary": "A short, sponsored by QVAC, whose title says DeepSeek ran nearly twice as fast on the same GPUs; the listing gives no further detail.",
+      "links": []
+    }
+  ],
+  "papers": [
+    {
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "layer": "Models & Research",
+      "body": "Samarth Raina, Vidhi Bhutani, et al. — one sentence saying a scored model earlier gave the scorer a low rating made scorers assign lower scores on 94% of matched tasks on average, and 98.4% of rationales did not acknowledge it.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.51184"
+        }
+      ]
+    },
+    {
+      "title": "PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments",
+      "layer": "Applications & Policy",
+      "body": "Zheng Jiang, Fang Niu, et al. — across 8 frontier multimodal models on 102 multi-session tasks, the strongest system (GPT-6.3 Astra) reaches 64.7% Subtask Pass Rate but only 24.5% Overall Pass Rate.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.51073"
+        }
+      ]
+    },
+    {
+      "title": "Agreement Is Not Enough: Model-Refined Segmentation Benchmarks Can Favor the Refiner's Family",
+      "layer": "Models & Research",
+      "body": "Lian Duan, Shuchen Dong, et al. — the SAM-refined COCO-ReM labels remove all 12 ranking reversals against LVIS but introduce 13 others, all favoring SAM's relatives, while the human-refined Sama-COCO does not show this.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.50800"
+        }
+      ]
+    },
+    {
+      "title": "Neural Space Programming: Compiling Natural Language into Biological Neural System",
+      "layer": "Models & Research",
+      "body": "Yuxiang Wei, Zundong Wu, et al. — frontier LLMs write wiring code for simulated neural systems without gradient training, averaging 87.2% and 75.7% task accuracy against 17.8% for gradient and RL, and an independent LLM pinpoints behavior-driving neurons from raw weights in 92.0% of passing networks.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.50985"
+        }
+      ]
+    },
+    {
+      "title": "Peacodec: Automatic Compressor Discovery with AI",
+      "layer": "Platforms & Tools",
+      "body": "Dongyin Hu, Mingmin Zhao — an agent workflow using multi-session recursive self-improvement discovers compressors in 3-hour runs costing about $10 each, with bitrate cut by 13.5-75.8% on scientific data and gains over JPEG XL and Opus.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.51042"
+        }
+      ]
+    },
+    {
+      "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+      "layer": "Models & Research",
+      "body": "Oliver Zahn — with the reader fixed, about 700 tokens from a versioned fact store instead of a roughly 959K-token raw window lift 3-hop accuracy from 34.4% to 66.7%, mostly through fact extraction at ingest.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.51130"
+        }
+      ]
+    },
+    {
+      "title": "ClawDojo: Safe, Programmable Defense Testing for Personal Agents",
+      "layer": "Platforms & Tools",
+      "body": "Reshabh K Sharma, Linxi Jiang, et al. — a harness that runs real defense code on an unmodified personal agent reports that per-tool-call policy defenses are among the most effective but vary widely in utility cost visible only on clean runs.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.50412"
+        }
+      ]
+    },
+    {
+      "title": "Share the Model, Share the Labels: Gradient-Boosted Trees Can Reveal Their Training Targets",
+      "layer": "Data",
+      "body": "Tetsuji Kuboyama — from LightGBM models with default settings and 1,000 training rows, the author recovers on average 95.0% of targets almost exactly, compared with 0.66% from the models' own predictions.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.50309"
+        }
+      ]
+    },
+    {
+      "title": "Learning While Preserving Old Predictions / Forgetting Is the Easy Part",
+      "layer": "Models & Research",
+      "body": "Oliver Zahn — with replay covering earlier facts, forgetting fell from 50 to 94% without replay to 4 to 18% with it on every base tried from 7B to a 397B MoE, but learning that a fact changed required a stated correction.",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.51103"
+        }
+      ]
+    }
+  ],
+  "threads": [
+    {
+      "name": "Coordinated frontier pacing",
+      "update": "Nothing new; no shared start-or-pause rule appears and the controls in view remain unilateral."
+    },
+    {
+      "name": "Vertical platform plays (labs)",
+      "update": "No lab announcement today; the DuplexBridge paper describes OpenAI's Skydive as streaming desktop video and speech to a proprietary GPT planner, which touches the product surface only in passing."
+    },
+    {
+      "name": "Lab supremacy race",
+      "update": "Still task-level: GPT-6.3 Astra is the strongest of eight systems on PersonalOSWorld at 64.7% subtask and 24.5% overall pass, and it outscored GPT-6 Astra on FlemingBench ExDiscovery, but neither is a lab-level comparison."
+    },
+    {
+      "name": "Agent misalignment goes public",
+      "update": "No new incident; Silent Influence adds that scorers shifted on 94% of matched tasks from a one-sentence prior rating while 98.4% of rationales never mentioned it, and ClawDojo adds a harness for testing personal-agent defenses."
+    },
+    {
+      "name": "AI misuse: autonomous attack chains",
+      "update": "Research demonstrations only: RAGossip reports a 0.9801 macro ROC-AUC for inferring which documents a RAG service indexed, and gradient-boosted tree models are shown to leak training labels; no observed incidents."
+    },
+    {
+      "name": "OpenAI monetization",
+      "update": "Nothing new; no price or packaging appears today."
+    },
+    {
+      "name": "Efficiency race",
+      "update": "LoopDive lifts geometric-mean speedup on Huginn from 7.32x to 8.80x with exact sampling, and the Tangra and MXFP4-BP211 systems papers continue the serving-side push."
+    },
+    {
+      "name": "Agentic reliability",
+      "update": "Robust-RSI shows repair rate falling from 89.5% to 75.3% as trial budget grows, PersonalOSWorld puts the best overall pass rate at 24.5%, and the Ollama overflow result shows rules disappearing without an error."
+    },
+    {
+      "name": "Provenance & synthetic media",
+      "update": "Nothing new on detectors; a human-study paper reports review suggestions raised accuracy on generated video by 6.7 points but lowered it on real video by 4.5 points, mostly by shifting answers toward \"AI-generated\"."
+    },
+    {
+      "name": "Weight-space programming",
+      "update": "Neural Space Programming extends the line to compiled biological-style networks whose behaviors an LLM can read from raw weights in 92.0% of passing cases, with edits that change a single behavior."
+    },
+    {
+      "name": "Decision models",
+      "update": "Nothing new; the use-and-audit line stands."
+    },
+    {
+      "name": "AI-driven science results",
+      "update": "More author-claimed results: an agent-evolved physics simulator beats Cosmos 3 Super (64B) on a held-out set, while FlemingBench puts the miss rate on side discoveries at 86.0%; none independently verified."
+    },
+    {
+      "name": "Recursive self-improvement claims",
+      "update": "Robust-RSI and Physical RSI Gym add measured caveats, with repairs lost during search and gains that differ in sustainability, and Peacodec adds a multi-session self-improvement workflow; no lab claims a closed loop."
+    },
+    {
+      "name": "Post-quantum cryptography",
+      "update": "Nothing new on the findings or migration."
+    },
+    {
+      "name": "Government gating of frontier models",
+      "update": "Nothing new on the four-state suit."
+    },
+    {
+      "name": "AI risk insurance",
+      "update": "Nothing priced today."
+    },
+    {
+      "name": "Embedded third-party evaluation",
+      "update": "Nothing new; the embedded-evaluator model stays Anthropic's."
+    },
+    {
+      "name": "Vulnerability disclosure clocks",
+      "update": "Nothing new on the deadlines."
+    },
+    {
+      "name": "Evaluation validity",
+      "update": "Verifier² finds upheld serious flaws in 17% to 96% of tasks across 15 benchmarks, the COCO-ReM study shows model-refined labels favoring the refiner's family, and a power analysis shows two aggregate scores cannot reliably name a winner."
+    },
+    {
+      "name": "Looped language models",
+      "update": "The thread fills in on two fronts: LoopDive adds exact speculative decoding for looped models, and the variable-loop GRPO study finds token savings from compression that its title attributes to scaffolding rather than latent composition."
+    }
+  ]
+}
